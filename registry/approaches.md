@@ -81,3 +81,9 @@ See [B0-06](../archive/B0-06-mathematica-transforms.md).
 - Adjacent valuation experiments remain parked absent a concrete historical Collatz link; no-direct-match paths are not definitive content exclusions.
 
 See [B0-07](../archive/B0-07-mathematica-hidden-sources.md).
+
+## B0-08 refinement
+
+- H002/H001: complex_iterated.wls explicitly rewrites the reversed-parity cosine blend in complex exponentials and attempts symbolic composition. This is a related historical variant, not a correct integer Collatz extension. Fifteen other iteration/complex scripts yielded no direct match in provisional scans and were not imported.
+
+See [B0-08](../archive/B0-08-mathematica-iteration-scan.md).
