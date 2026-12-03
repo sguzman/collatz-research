@@ -53,3 +53,12 @@ See [B0-03 notebook intake](../archive/B0-03-collatz-junk-notebooks.md) for immu
 - H009/H014: composition operator and speculative infinite sums; undefined limit and summability assumptions remain open.
 
 See [B0-04](../archive/B0-04-mathematica-collatz.md).
+
+## B0-05 refinements
+
+- H005/H017: fixed dictionary transfer across starting integers and explicit compressed-suffix exception searches (requested ranges up to 10000); outcomes unverified. See enough_grammars_for_now.wls lines 889–964.
+- H005/H018: iterative grammar induction state, expanded cardinalities and dictionary hierarchy; compare distinct substitution schemes and scoring rules without conflating local symbol names. Long macros may memorize a corpus.
+- H003/H004: exploratory inverse-like congruences and arithmetic compatibility in grammar_stuff.wls; no established theorem.
+- Generic text/pi grammar experiments excluded from substantive Collatz registry.
+
+See [B0-05](../archive/B0-05-mathematica-grammar.md).
