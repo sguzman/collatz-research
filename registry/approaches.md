@@ -1,0 +1,29 @@
+# Historical approach candidates
+
+Initial registry, based on historical README/idea lists and secondary portfolio summaries; no novelty, proof, or reproduction claimed. All entries are unverified and not authorized for new execution.
+
+Source keys: [CJ](https://github.com/sguzman/collatz-junk/blob/dda1f9378e927c342f632f3a55a7f69828764f4f/README.md), [MR](https://github.com/sguzman/math-research/blob/704b140efc5760d1e60380cf95727619cc9ee2bc/README.md), [AM](https://github.com/sguzman/articles/blob/c264c26cdfbeb55fbaa230ab47a3875710cee183/notes/math.md), [AT](https://github.com/sguzman/articles/blob/c264c26cdfbeb55fbaa230ab47a3875710cee183/notes/treatise.md), [PC](https://github.com/sguzman/math-portfolio/blob/0e2c5b2d1681114d145e7d301f5a544a4e9866c0/notes/collatz-junk.md), [PM](https://github.com/sguzman/math-portfolio/blob/0e2c5b2d1681114d145e7d301f5a544a4e9866c0/notes/MathematicaMathFun.md).
+
+| ID | Historical idea | Source | Next intake task |
+|---|---|---|---|
+| H001 | Function composition / iteration operator | CJ, MR | Recover exact composition convention |
+| H002 | Analytic parity selector / trigonometric clock | CJ, PC | Recover real and complex variants |
+| H003 | Graph and inverse-tree structures | CJ, PM | Find graph definitions |
+| H004 | Number-theoretic approach (broad) | CJ | Locate specific claims |
+| H005 | Parity words and formal grammars / rewrite rules | CJ, PC, PM | Reconstruct rule induction and compression |
+| H006 | Parity statistics and local motifs | CJ, PC | Recover sampling and statistics |
+| H007 | Markov chains as hypothesis tests | CJ | Locate transition assumptions |
+| H008 | Power-of-two buckets and boundary displacement | CJ | Recover bucket and deviation definitions |
+| H009 | Operator theory / semigroups of bounded linear operators | MR, AM, AT | Identify space, operators and hypotheses |
+| H010 | Integral transform of orbit lengths | MR, AM | Recover proposed transform |
+| H011 | Zero-absorbing variant T(1)=T(0)=0 | MR, AM | Distinguish modified and standard maps |
+| H012 | Random iteration across evens | MR, AM | Recover statement and randomness model |
+| H013 | Zeta function and complex-plane topology | MR | Recover proposed map and topology |
+| H014 | Double integral and indefinite iteration toward fixed point | MR | Recover integration and limit definitions |
+| H015 | Reduction to odd step hitting power of two | MR | Disambiguate universal orbit claim vs single step |
+| H016 | Memoization and computational trajectory generation | PC | Recover algorithms and baseline conventions |
+| H017 | Automata / finite-state and language limits | PM | Recover states, transitions and scope |
+| H018 | Grammar analysis via vector-space representation | PC | Recover vector encoding and metric |
+| H019 | Logarithmic counting and orbit measures | PM | Recover exact measures |
+
+These IDs are editorial groupings, not independent discoveries. MR and AM overlap and must be de-duplicated. PC and PM are secondary summaries; link primary scripts after review.
