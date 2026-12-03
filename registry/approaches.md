@@ -27,3 +27,12 @@ Source keys: [CJ](https://github.com/sguzman/collatz-junk/blob/dda1f9378e927c342
 | H019 | Logarithmic counting and orbit measures | PM | Recover exact measures |
 
 These IDs are editorial groupings, not independent discoveries. MR and AM overlap and must be de-duplicated. PC and PM are secondary summaries; link primary scripts after review.
+
+## B0-02 refinements
+
+- H008/H019: dyadic logarithmic phase of the odd part and its variation along trajectories; see collatz_but_i_give_up_for_now.wls and collatz_but_its_unsolvable.wls.
+- H005/H017: regex candidate languages and even-run-length encodings; see collatz_most_explanative_grammar_rules.wls.
+- H002: correctly oriented and reversed analytic blends both occur in historical sources; see collatz_i_think.wls and collatz_alternative_to_trig_clock.wls respectively.
+- H016: partial cached sequence with unresolved tail is a computational artifact, not a counterexample.
+
+Full source links and caveats: [B0-02](../archive/B0-02-collatz-junk.md).
