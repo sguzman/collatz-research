@@ -72,3 +72,12 @@ See [B0-05](../archive/B0-05-mathematica-grammar.md).
 - iteration_as_FSM.wls excluded from substantive intake unless further evidence establishes a concrete Collatz link.
 
 See [B0-06](../archive/B0-06-mathematica-transforms.md).
+
+## B0-07 refinements
+
+- H019: explicit entropy/discrete wavelet/scalogram experiments on a finite Collatz orbit, disc-ztr.wls lines 268–308; no reproduced results.
+- H009: primary historical Dirichlet series formula in found-it.wls, parity-split transform in log-zeta.wls, generating/Z transforms in gen-funcs.wls and backtomath.wls. Distinguish map values, orbit statistics, composition and convolution.
+- H005/H006/H017: multiscale parity-window tallies at lengths 2,4,8,16,32 in lang_id_at_limit.wls.
+- Adjacent valuation experiments remain parked absent a concrete historical Collatz link; no-direct-match paths are not definitive content exclusions.
+
+See [B0-07](../archive/B0-07-mathematica-hidden-sources.md).
