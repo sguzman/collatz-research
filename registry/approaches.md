@@ -36,3 +36,11 @@ These IDs are editorial groupings, not independent discoveries. MR and AM overla
 - H016: partial cached sequence with unresolved tail is a computational artifact, not a counterexample.
 
 Full source links and caveats: [B0-02](../archive/B0-02-collatz-junk.md).
+
+## B0-03 refinements
+
+- H003/H017: historical two-state parity graph with arithmetic edge labels, line graph and cycle queries; separate three-state abstraction. Distinguish abstract walks from admissible integer trajectories.
+- H002: explicit correctly oriented analytic interpolation recovered in notebook In[1–5]; cached Reduce failure is not a theorem.
+- H016: first-hit count is distinguished from fixed-length iteration of the nonabsorbing map.
+
+See [B0-03 notebook intake](../archive/B0-03-collatz-junk-notebooks.md) for immutable source anchors and caveats.
