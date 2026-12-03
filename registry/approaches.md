@@ -62,3 +62,13 @@ See [B0-04](../archive/B0-04-mathematica-collatz.md).
 - Generic text/pi grammar experiments excluded from substantive Collatz registry.
 
 See [B0-05](../archive/B0-05-mathematica-grammar.md).
+
+## B0-06 refinements
+
+- H002/H009/H014: explicit Mellin/Fourier transform attempts of the analytic map; classical convergence and regularization must be distinguished. Some historical recurrences select parity by iteration index, not state.
+- H011: primary-source zero-absorbing map confirmed, with plotting, iteration and transform attempts.
+- H004/H017: equational proof attempts over parity algebra include incorrect trial axioms; no valid global result established.
+- H005/H019: separate grammar dictionary with weights 3/4 and 9/4; historical tallies unverified.
+- iteration_as_FSM.wls excluded from substantive intake unless further evidence establishes a concrete Collatz link.
+
+See [B0-06](../archive/B0-06-mathematica-transforms.md).
