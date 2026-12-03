@@ -44,3 +44,12 @@ Full source links and caveats: [B0-02](../archive/B0-02-collatz-junk.md).
 - H016: first-hit count is distinguished from fixed-length iteration of the nonabsorbing map.
 
 See [B0-03 notebook intake](../archive/B0-03-collatz-junk-notebooks.md) for immutable source anchors and caveats.
+
+## B0-04 refinements
+
+- H005/H019: historical compressed parity motifs carry multiplicative slope weights (9/8, 3/4, 27/8). Preserve the affine offsets and chronological composition in any eventual reconstruction; historical exponent/count assignments vary.
+- H005/H018: parameterized grammar scores and greedy rule selection; multiple nominal compression metrics, not verified savings.
+- H008/H016: explicit dyadic displacement-like experiments and requested stopping-time histograms up to one million starts (execution not verified).
+- H009/H014: composition operator and speculative infinite sums; undefined limit and summability assumptions remain open.
+
+See [B0-04](../archive/B0-04-mathematica-collatz.md).
