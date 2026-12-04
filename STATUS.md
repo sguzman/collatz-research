@@ -34,6 +34,6 @@ C01 audit executed twice in V8 (first wall time 336 ms; second 345 ms); exact CP
 
 ## Active campaign C06
 
-- [ ] C06: [authorized plan](campaigns/C06/PLAN.md). Original budget authorized 2026-12-04 local. Initial seven-source [transform intake](campaigns/C06/01-transform-intake.md) and exact historical Dirichlet identity verified algebraically; new bounded Koopman candidate specified. Next C06-01: complete transform/domain ledger; then C06-02 operator convergence and bridge. No numerical experiment yet.
+- [ ] C06: [authorized plan](campaigns/C06/PLAN.md). Original budget authorized 2026-12-04 local. Initial seven-source [transform intake](campaigns/C06/01-transform-intake.md) and exact historical Dirichlet identity verified algebraically; new bounded Koopman candidate specified. C06-01 complete: source-led transform ledger, exact generating/Z/Laplace identities, no classical Mellin convergence, distribution and composition counterexamples. C06-02 complete: [bounded operator proofs](campaigns/C06/02-operators.md), unconditional full closed-unit-disk spectrum for killed ell-infinity operator, no uniform or strong sup-norm convergence, exact strong ell-one bridge, resolvent obstruction. Next C06-03: stopping-time transforms, literature attribution, then closure. No matrix required for exact obstruction. No numerical experiment yet.
 
-High recommended for conceptual operator analysis; Medium for routine implementation.
+High recommended for remaining convergence/transform and literature review; Medium for routine work.
