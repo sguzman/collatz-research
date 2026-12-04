@@ -15,7 +15,7 @@ The public snapshot manifest inventories default branches only, not all historic
 
 ## Active work
 
-- [ ] C01: [authorized plan](campaigns/C01/PLAN.md). C01-01 complete: [map and parity-word deductive notes](campaigns/C01/01-map-and-words.md). C01-02 complete: [inverse edges, cycles and parity-axiom audit](campaigns/C01/02-inverse-cycles-axioms.md). Next C01-03: bounded independent numerical cross-check, then result memo.
+- [ ] C01: [authorized plan](campaigns/C01/PLAN.md). C01-01 complete: [map and parity-word deductive notes](campaigns/C01/01-map-and-words.md). C01-02 complete: [inverse edges, cycles and parity-axiom audit](campaigns/C01/02-inverse-cycles-axioms.md). C01-03 complete: [bounded audit](campaigns/C01/03-bounded-audit.md), all assertions passed. Next C01-04: result memo and C02 handoff.
 - [ ] C02: [authorized plan](campaigns/C02/PLAN.md). Queued; implement reference and optimized exact trajectory tools after C01 conventions; test and record budget usage.
 
-No executable work yet; compute usage not started. No Lean toolchain or manuscript commissioned.
+C01 audit executed twice in V8 (first wall time 336 ms; second 345 ms); exact CPU/RSS metering unavailable. C02 executable work not started. No Lean toolchain or manuscript commissioned.

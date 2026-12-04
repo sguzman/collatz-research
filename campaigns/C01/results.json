@@ -1,0 +1,23 @@
+{
+  "starts": 10000,
+  "max_word_length": 16,
+  "shortcut_words": 131071,
+  "standard_words": 131071,
+  "standard_admissible": 6763,
+  "standard_impossible": 124308,
+  "shortcut_unobserved": 84688,
+  "standard_unobserved": 98,
+  "prefix_endpoint_checks": 340000,
+  "inverse_target_checks": 20000,
+  "first_hit_checks": 5,
+  "status": "pass",
+  "execution": {
+    "runtime": "hosted V8 isolate",
+    "wall_ms": [
+      336,
+      345
+    ],
+    "cpu_ms": null,
+    "peak_rss_bytes": null
+  }
+}

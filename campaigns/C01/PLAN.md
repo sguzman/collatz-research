@@ -6,7 +6,7 @@ Budget: word length ≤16; starting integers ≤10,000 for finite sanity checks;
 
 - [x] C01-01: standard/accelerated/odd-only/absorbing conventions and equivalences; exact affine word action and admissibility.
 - [x] C01-02: inverse edges, cycle constraints, power-of-two target and historical parity-axiom audit.
-- [ ] C01-03: bounded independent integer-step checks; report failures or exact covered ranges.
+- [x] C01-03: bounded independent integer-step checks; report failures or exact covered ranges.
 - [ ] C01-04: result memo, open obligations, handoff to C02.
 
 Evidence labels: deductive notes (not machine checked), finite tests (only after execution), historical statements separately attributed. Stop after bounded audit; no proof of global termination assumed.
