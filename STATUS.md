@@ -24,8 +24,10 @@ C01 audit executed twice in V8 (first wall time 336 ms; second 345 ms); exact CP
 
 - [x] C03: [final result](campaigns/C03/RESULT.md). Historical suffix reconstruction falsified by six exceptions; A/B held-out savings; empty learned dictionary explained by first-rule barrier. Conservative ledger 4949997/5000000. No further C03 runs authorized.
 
-## Active campaign C04
+## Completed campaign C04
 
-- [ ] C04: [authorized plan](campaigns/C04/PLAN.md). Owner explicitly authorized original proposed budget on 2026-12-04 local. C04-01 complete: [historical metric reconstruction](campaigns/C04/01-metrics.md), eight primary sources reopened. C04-02 complete: [predeclared design](campaigns/C04/02-design.md), exact phase ordering, 8000-start split, parity/valuation surrogates, finite residue controls, shared-tail diagnostics and bounded signal analysis. C04-03A: isolated checked trajectory/phase and descriptive-statistics modules written; [checkpoint](campaigns/C04/03A-implementation.md). Build and tests pending. C04-03B: [model and control checkpoint](campaigns/C04/03B-models.md), conditional models, shared-tail sensitivity, residue and signal controls written. C04-03C: [runner and build gate](campaigns/C04/03C-runner.md) committed; isolated compile/pure-test CI passed (47369608229; 11/11 tests). C04-03D: [verified build and one-shot gate](campaigns/C04/03D-execution.md). C04-03E complete: [verified experiment results](campaigns/C04/03E-results.md), [full aggregate JSON](campaigns/C04/results.json). Run 47378918206 succeeded; 8000/8000 primary reached, 910329 charged transitions, all controls passed. Novel-state sensitivity reverses fitted valuation gain. Next C04-04: arithmetic/statistical synthesis and closure; no further runs. C05–C06 proposed only. Experiment results verified; no further experiments planned.
+- [x] C04: [final result](campaigns/C04/RESULT.md), [full aggregate](campaigns/C04/results.json). 8000/8000 reached, exact controls passed, 910329/10000000 transitions. Fitted valuation improvement reverses on novel unique odd states; 90.9712% shared train/test source visits. No further C04 runs authorized.
 
-Medium reasoning preferred for routine implementation; High design review complete; Medium recommended for implementation. Escalate for unexpected conceptual or proof issues.
+## Authorization gate
+
+Recommend C05 analytic and complex extensions with original proposal budget. C05–C06 require explicit selection. Medium preferred for routine work; High recommended for C05 conceptual design.
