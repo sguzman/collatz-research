@@ -1,0 +1,30 @@
+name: C02 Rust and Nix checks
+on:
+  push:
+    paths:
+      - 'Cargo.toml'
+      - 'Cargo.lock'
+      - 'src/**'
+      - 'flake.nix'
+      - 'flake.lock'
+      - '.github/workflows/c02.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Native Rust unit tests
+        run: |
+          rustc --version
+          cargo --version
+          cargo test --offline
+      - uses: cachix/install-nix-action@v31
+      - name: Nix development shell verification
+        run: |
+          nix flake lock
+          cat flake.lock
+          nix develop --no-write-lock-file --command cargo test --offline
