@@ -73,3 +73,7 @@ Deliverables: operator/domain and transform ledger, justified identities or coun
 ## Authorization gate
 
 Owner must name the campaign(s) or explicitly approve the recommended C01+C02 foundation. Any budget increases, new expensive experiments, GPU use, paper production or publication require additional direction where not covered by that authorization. A bare continuation before selection does not authorize original research. Once selected, persist activation and next task in STATUS and campaign plan before executing. Bootstrap acceptance is completion of the historical intake, synthesis and these proposals, not resolution of Collatz.
+
+## Second-generation proposals
+
+Original C01–C06 closed; see [phase-2 roadmap](phase-2/README.md) for separately proposed C07–C15. No execution authorization is implied.

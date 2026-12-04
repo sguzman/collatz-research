@@ -36,6 +36,11 @@ C01 audit executed twice in V8 (first wall time 336 ms; second 345 ms); exact CP
 
 - [x] C06: [final result](campaigns/C06/RESULT.md), [operator proofs](campaigns/C06/02-operators.md), [stopping-time transforms](campaigns/C06/03-stopping-times.md), [literature comparison](campaigns/C06/literature-crosscheck.md). All four stages complete. Exact full-disk spectral obstruction and survival/strong ell-one bridges; global arithmetic limit open. No optional matrix needed or run; no numerical budget used.
 
-## Portfolio complete
+## First-generation portfolio complete
 
 B0 and C01–C06 complete at authorized bounded scopes. No unfinished authorized work remains. New campaigns, further experiments or papers require explicit owner direction. Do not continue automatically. No universal Collatz proof or novelty claim.
+
+## Second-generation roadmap (planning only)
+
+- [x] Owner authorized drafting a second-generation roadmap on 2026-12-04 local. [Roadmap](campaigns/phase-2/README.md), [execution guidelines](campaigns/phase-2/GUIDELINES.md), and nine individual C07–C15 proposals complete.
+- All C07–C15 are PROPOSED / PARKED. No execution, experiments, proof formalization, toolchain installation or manuscript drafting authorized. No unfinished authorized work remains; stop until explicit campaign selection.
