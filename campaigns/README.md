@@ -1,3 +1,7 @@
 # Campaigns
 
-Historical bootstrap B0 is complete. No active original research campaign. See [candidate campaign portfolio](PROPOSALS.md) for six proposed campaigns, dependencies, limits and acceptance criteria. Owner selection is required before activation; each campaign gets an authorized plan, evidence log, result and stop criterion.
+Historical bootstrap B0 complete. C01 active and C02 authorized/queued. C03–C06 remain proposed only.
+
+- [C01 plan](C01/PLAN.md)
+- [C02 plan](C02/PLAN.md)
+- [Campaign portfolio](PROPOSALS.md)

@@ -1,6 +1,6 @@
 # B0-17 — Proposed original research campaigns
 
-Date: 2026-12-03 (local). Status: PROPOSED, none authorized. These plans are AI-assisted editorial proposals informed by the owner's historical research, not historical claims or demonstrations of novelty. See [synthesis](../archive/B0-16-historical-synthesis.md), [registry](../registry/approaches.md), and [research protocol](../docs/RESEARCH.md).
+Date: 2026-12-03 (local). Status: C01 and C02 authorized (see their PLAN.md files); C03–C06 PROPOSED only. Original budgets retained. These plans are AI-assisted editorial proposals informed by the owner's historical research, not historical claims or demonstrations of novelty. See [synthesis](../archive/B0-16-historical-synthesis.md), [registry](../registry/approaches.md), and [research protocol](../docs/RESEARCH.md).
 
 ## Portfolio and recommended sequence
 
@@ -34,7 +34,7 @@ Deliverables: definitions and lemma notes with proofs or explicit gaps; exact co
 
 Question: Can the historical trajectory, caching and first-hit experiments be reproduced without ambiguous stopping conventions?
 
-Work: build independent simple reference stepping and optimized exact-integer implementation; use arbitrary precision or checked overflow with explicit failure. Include first-hit-at-1, standard fixed-length iteration, parity word of executed steps, and separate historical terminal-symbol option. Cache only validated completed tails or retain explicit partial status. Compare implementations on contiguous and fixed seeded samples; document environment and performance. Proposed Rust/Nix implementation is not yet commissioned.
+Work: build independent simple reference stepping and optimized exact-integer implementation; use arbitrary precision or checked overflow with explicit failure. Include first-hit-at-1, standard fixed-length iteration, parity word of executed steps, and separate historical terminal-symbol option. Cache only validated completed tails or retain explicit partial status. Compare implementations on contiguous and fixed seeded samples; document environment and performance. Rust/Nix implementation authorized within C02 initial budget.
 
 Deliverables: reference/optimized tools, tests, reproducibility instructions, capped result schema. Acceptance: cross-implementation agreement on covered starts and map variants; edge cases 1,2,3,27, powers of two, cap and overflow behavior; deterministic seed and machine-readable run manifest. Initial cap: starts 1..100,000, at most 10,000 steps/start, aggregate 10 million steps, 30 CPU-minutes, 512 MiB working memory and 100 MiB output. Stop on mismatch with minimized failing case or after passing the bounded suite. No record-scale Collatz search.
 
