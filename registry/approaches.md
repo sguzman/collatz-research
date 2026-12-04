@@ -108,3 +108,10 @@ See [B0-10](../archive/B0-10-mathematica-general-scan.md).
 - Five identical root/wls path pairs indexed by blob SHA; canonical relevance pending.
 
 See [B0-11](../archive/B0-11-mathematica-step-selector.md).
+
+## B0-12 refinements
+
+- H002/H003: general parity blend and inverse solving of reversed selector; historical variants must not be conflated.
+- H006/H016: just_some_fun.wls contains grouped starting-parity stopping experiments and SequenceSplit; reconstruct semantics before interpretation.
+
+See [B0-12](../archive/B0-12-mathematica-small-files.md).
