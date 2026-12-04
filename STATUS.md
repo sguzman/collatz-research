@@ -32,8 +32,10 @@ C01 audit executed twice in V8 (first wall time 336 ms; second 345 ms); exact CP
 
 - [x] C05: [final result](campaigns/C05/RESULT.md), [grid](campaigns/C05/grid.json), [visualization](campaigns/C05/grid.svg). Map audit, local analytic proofs, literature attribution and one bounded 16384-point diagnostic complete; 30204 computed grid images. Integer basin bridge remains open. No further grid runs authorized.
 
-## Active campaign C06
+## Completed campaign C06
 
-- [ ] C06: [authorized plan](campaigns/C06/PLAN.md). Original budget authorized 2026-12-04 local. Initial seven-source [transform intake](campaigns/C06/01-transform-intake.md) and exact historical Dirichlet identity verified algebraically; new bounded Koopman candidate specified. C06-01 complete: source-led transform ledger, exact generating/Z/Laplace identities, no classical Mellin convergence, distribution and composition counterexamples. C06-02 complete: [bounded operator proofs](campaigns/C06/02-operators.md), unconditional full closed-unit-disk spectrum for killed ell-infinity operator, no uniform or strong sup-norm convergence, exact strong ell-one bridge, resolvent obstruction. Next C06-03: stopping-time transforms, literature attribution, then closure. No matrix required for exact obstruction. No numerical experiment yet.
+- [x] C06: [final result](campaigns/C06/RESULT.md), [operator proofs](campaigns/C06/02-operators.md), [stopping-time transforms](campaigns/C06/03-stopping-times.md), [literature comparison](campaigns/C06/literature-crosscheck.md). All four stages complete. Exact full-disk spectral obstruction and survival/strong ell-one bridges; global arithmetic limit open. No optional matrix needed or run; no numerical budget used.
 
-High recommended for remaining convergence/transform and literature review; Medium for routine work.
+## Portfolio complete
+
+B0 and C01–C06 complete at authorized bounded scopes. No unfinished authorized work remains. New campaigns, further experiments or papers require explicit owner direction. Do not continue automatically. No universal Collatz proof or novelty claim.
