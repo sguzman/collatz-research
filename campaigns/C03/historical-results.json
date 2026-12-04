@@ -1,0 +1,323 @@
+{
+  "commit": "56553e5c10d6a8a38f05bf006a2d0a797d516c45",
+  "run_id": 47261234694,
+  "job_id": 144800895228,
+  "result": {
+    "limit": 3000000,
+    "used": 2999997,
+    "stop": "symbol_budget",
+    "complete": [
+      72,
+      71
+    ],
+    "nonreached": [
+      0,
+      0
+    ],
+    "first_nine_rule_suffix_exceptions": [
+      5,
+      2006,
+      2007,
+      16,
+      21,
+      64
+    ],
+    "rows": [
+      {
+        "dictionary": 0,
+        "group": 0,
+        "terminal_inclusive": false,
+        "dictionary_bits": 248,
+        "metrics": {
+          "n": 72,
+          "raw": 1943,
+          "encoded": 571,
+          "raw_bits": 1943,
+          "encoded_bits": 2284,
+          "rle_bits": 3438,
+          "block_bits": 2040,
+          "short": 5,
+          "match_suffix": 0,
+          "terminal_macro": 0
+        }
+      },
+      {
+        "dictionary": 0,
+        "group": 0,
+        "terminal_inclusive": true,
+        "dictionary_bits": 248,
+        "metrics": {
+          "n": 72,
+          "raw": 2015,
+          "encoded": 643,
+          "raw_bits": 2015,
+          "encoded_bits": 2572,
+          "rle_bits": 3582,
+          "block_bits": 2120,
+          "short": 3,
+          "match_suffix": 65,
+          "terminal_macro": 0
+        }
+      },
+      {
+        "dictionary": 0,
+        "group": 1,
+        "terminal_inclusive": false,
+        "dictionary_bits": 248,
+        "metrics": {
+          "n": 71,
+          "raw": 6167,
+          "encoded": 1549,
+          "raw_bits": 6167,
+          "encoded_bits": 6196,
+          "rle_bits": 11012,
+          "block_bits": 6268,
+          "short": 0,
+          "match_suffix": 0,
+          "terminal_macro": 0
+        }
+      },
+      {
+        "dictionary": 0,
+        "group": 1,
+        "terminal_inclusive": true,
+        "dictionary_bits": 248,
+        "metrics": {
+          "n": 71,
+          "raw": 6238,
+          "encoded": 1620,
+          "raw_bits": 6238,
+          "encoded_bits": 6480,
+          "rle_bits": 11154,
+          "block_bits": 6368,
+          "short": 0,
+          "match_suffix": 69,
+          "terminal_macro": 0
+        }
+      },
+      {
+        "dictionary": 1,
+        "group": 0,
+        "terminal_inclusive": false,
+        "dictionary_bits": 280,
+        "metrics": {
+          "n": 72,
+          "raw": 1943,
+          "encoded": 571,
+          "raw_bits": 1943,
+          "encoded_bits": 2284,
+          "rle_bits": 3438,
+          "block_bits": 2040,
+          "short": 5,
+          "match_suffix": 0,
+          "terminal_macro": 0
+        }
+      },
+      {
+        "dictionary": 1,
+        "group": 0,
+        "terminal_inclusive": true,
+        "dictionary_bits": 280,
+        "metrics": {
+          "n": 72,
+          "raw": 2015,
+          "encoded": 513,
+          "raw_bits": 2015,
+          "encoded_bits": 2052,
+          "rle_bits": 3582,
+          "block_bits": 2120,
+          "short": 9,
+          "match_suffix": 0,
+          "terminal_macro": 65
+        }
+      },
+      {
+        "dictionary": 1,
+        "group": 1,
+        "terminal_inclusive": false,
+        "dictionary_bits": 280,
+        "metrics": {
+          "n": 71,
+          "raw": 6167,
+          "encoded": 1549,
+          "raw_bits": 6167,
+          "encoded_bits": 6196,
+          "rle_bits": 11012,
+          "block_bits": 6268,
+          "short": 0,
+          "match_suffix": 0,
+          "terminal_macro": 0
+        }
+      },
+      {
+        "dictionary": 1,
+        "group": 1,
+        "terminal_inclusive": true,
+        "dictionary_bits": 280,
+        "metrics": {
+          "n": 71,
+          "raw": 6238,
+          "encoded": 1482,
+          "raw_bits": 6238,
+          "encoded_bits": 5928,
+          "rle_bits": 11154,
+          "block_bits": 6368,
+          "short": 0,
+          "match_suffix": 0,
+          "terminal_macro": 69
+        }
+      },
+      {
+        "dictionary": 2,
+        "group": 0,
+        "terminal_inclusive": false,
+        "dictionary_bits": 104,
+        "metrics": {
+          "n": 72,
+          "raw": 1943,
+          "encoded": 875,
+          "raw_bits": 1943,
+          "encoded_bits": 2625,
+          "rle_bits": 3438,
+          "block_bits": 2040,
+          "short": 3,
+          "match_suffix": 0,
+          "terminal_macro": 0
+        }
+      },
+      {
+        "dictionary": 2,
+        "group": 0,
+        "terminal_inclusive": true,
+        "dictionary_bits": 104,
+        "metrics": {
+          "n": 72,
+          "raw": 2015,
+          "encoded": 947,
+          "raw_bits": 2015,
+          "encoded_bits": 2841,
+          "rle_bits": 3582,
+          "block_bits": 2120,
+          "short": 2,
+          "match_suffix": 0,
+          "terminal_macro": 0
+        }
+      },
+      {
+        "dictionary": 2,
+        "group": 1,
+        "terminal_inclusive": false,
+        "dictionary_bits": 104,
+        "metrics": {
+          "n": 71,
+          "raw": 6167,
+          "encoded": 2442,
+          "raw_bits": 6167,
+          "encoded_bits": 7326,
+          "rle_bits": 11012,
+          "block_bits": 6268,
+          "short": 0,
+          "match_suffix": 0,
+          "terminal_macro": 0
+        }
+      },
+      {
+        "dictionary": 2,
+        "group": 1,
+        "terminal_inclusive": true,
+        "dictionary_bits": 104,
+        "metrics": {
+          "n": 71,
+          "raw": 6238,
+          "encoded": 2513,
+          "raw_bits": 6238,
+          "encoded_bits": 7539,
+          "rle_bits": 11154,
+          "block_bits": 6368,
+          "short": 0,
+          "match_suffix": 0,
+          "terminal_macro": 0
+        }
+      },
+      {
+        "dictionary": 3,
+        "group": 0,
+        "terminal_inclusive": false,
+        "dictionary_bits": 56,
+        "metrics": {
+          "n": 72,
+          "raw": 1943,
+          "encoded": 965,
+          "raw_bits": 1943,
+          "encoded_bits": 1930,
+          "rle_bits": 3438,
+          "block_bits": 2040,
+          "short": 3,
+          "match_suffix": 0,
+          "terminal_macro": 0
+        }
+      },
+      {
+        "dictionary": 3,
+        "group": 0,
+        "terminal_inclusive": true,
+        "dictionary_bits": 56,
+        "metrics": {
+          "n": 72,
+          "raw": 2015,
+          "encoded": 1037,
+          "raw_bits": 2015,
+          "encoded_bits": 2074,
+          "rle_bits": 3582,
+          "block_bits": 2120,
+          "short": 2,
+          "match_suffix": 0,
+          "terminal_macro": 0
+        }
+      },
+      {
+        "dictionary": 3,
+        "group": 1,
+        "terminal_inclusive": false,
+        "dictionary_bits": 56,
+        "metrics": {
+          "n": 71,
+          "raw": 6167,
+          "encoded": 2747,
+          "raw_bits": 6167,
+          "encoded_bits": 5494,
+          "rle_bits": 11012,
+          "block_bits": 6268,
+          "short": 0,
+          "match_suffix": 0,
+          "terminal_macro": 0
+        }
+      },
+      {
+        "dictionary": 3,
+        "group": 1,
+        "terminal_inclusive": true,
+        "dictionary_bits": 56,
+        "metrics": {
+          "n": 71,
+          "raw": 6238,
+          "encoded": 2818,
+          "raw_bits": 6238,
+          "encoded_bits": 5636,
+          "rle_bits": 11154,
+          "block_bits": 6368,
+          "short": 0,
+          "match_suffix": 0,
+          "terminal_macro": 0
+        }
+      }
+    ]
+  },
+  "measurement": {
+    "user_cpu_seconds": 0,
+    "system_cpu_seconds": 0,
+    "wall_seconds": 0,
+    "peak_rss_kib": 2304,
+    "exit_status": 0
+  }
+}
