@@ -40,3 +40,7 @@ The local disks and fixed-point obstruction evaluate a tempting strategy: prove 
 ## Next
 
 One bounded complex diagnostic is useful as a negative-control illustration of competing behaviors, not a proof of basin coverage. Before executing, predeclare grid, capped iteration/overflow threshold, conservative disk-entry tests, exact controls and ambiguous outcomes. Use pinned isolated Rust implementation. No symbolic expansion above depth3; quantitative proof uses the derivative chain rule only. No new numerical grid or root search performed here.
+
+## Literature cross-check and general integer-cycle multiplier
+
+See [literature cross-check](literature-crosscheck.md) for dated historical evidence, older published interpolation, the November 2026 preprint and the adapted proof that every hypothetical positive integer cycle is attracting for F. The fundamental multiplier and integer derivative calculations overlap published work; do not claim novelty. This strengthens the obstruction to using local attraction alone as a global proof.
