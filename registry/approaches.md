@@ -101,3 +101,10 @@ See [B0-09](../archive/B0-09-mathematica-analysis-scan.md).
 - H009: grim.wls independently confirms Fourier transform of the analytic map; no proof recovered.
 
 See [B0-10](../archive/B0-10-mathematica-general-scan.md).
+
+## B0-11 refinement
+
+- H001/H002: studying-polys.wls lines 230–285 records the integer HeavisideTheta parity selector and Nest experiments. Distinguish integer correctness from any real/complex extension; no new proof or execution.
+- Five identical root/wls path pairs indexed by blob SHA; canonical relevance pending.
+
+See [B0-11](../archive/B0-11-mathematica-step-selector.md).
