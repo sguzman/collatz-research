@@ -1,0 +1,23 @@
+name: C04 isolated build and pure tests
+on:
+  push:
+    paths:
+      - 'campaigns/C04/*.rs'
+      - '.github/workflows/c04-build.yml'
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: cachix/install-nix-action@v31
+      - name: Compile pinned substrate library
+        run: nix develop --no-write-lock-file --command rustc --edition=2021 --crate-name collatz_substrate --crate-type rlib src/lib.rs -O -o /tmp/libcollatz_substrate.rlib
+      - name: Compile and run pure C04 unit fixtures
+        run: |
+          nix develop --no-write-lock-file --command rustc --edition=2021 --test campaigns/C04/main.rs --extern collatz_substrate=/tmp/libcollatz_substrate.rlib -o /tmp/c04-tests
+          /tmp/c04-tests
+      - name: Compile isolated release runner (do not execute)
+        run: nix develop --no-write-lock-file --command rustc --edition=2021 -O campaigns/C04/main.rs --extern collatz_substrate=/tmp/libcollatz_substrate.rlib -o /tmp/c04-run

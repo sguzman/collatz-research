@@ -1,0 +1,5 @@
+# C04-03C — Runner and build gate
+
+Added main.rs and report.rs, connecting all predeclared controls, primary split, training-only fit, aggregate/stratified/per-start scoring and exact shared-state counts. The runner checks the sum of ledger categories, emits one C04_RESULT JSON record per section and C04_COMPLETE only after all assertions. Group reports have counts/outcomes/survival bounds and model scores; full reached histogram only at split level, so logs remain compact. The design's optional seed27 plot and optional log-signal wavelet are not emitted; seed27 is a reference fixture. No surrogate draws.
+
+Build-only workflow c04-build.yml compiles the pinned substrate as rlib, compiles and executes isolated C04 tests (literal paths, synthetic arrays, arithmetic fixtures only), and compiles release runner without executing it. No C02 or C03 suites/experiments. No transition budget spent by pure tests. Await exact-commit build result and inspect any failures before adding separate one-shot execution gate. No compilation result asserted yet.
