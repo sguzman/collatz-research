@@ -1,0 +1,112 @@
+{
+  "commit": "c87f4706cdc953c40f7407f547595c3f0d681a66",
+  "run_id": 47264145472,
+  "job_id": 144810550385,
+  "result": {
+    "used": 1150000,
+    "limit": 1150000,
+    "stop": "symbol_budget",
+    "train_requested": 64,
+    "test_requested": 64,
+    "rules": [],
+    "rows": [
+      {
+        "group": 0,
+        "method": 0,
+        "n": 64,
+        "raw_bits": 1696,
+        "tokens": 1696,
+        "payload_bits": 1696,
+        "dictionary_bits": 0
+      },
+      {
+        "group": 0,
+        "method": 1,
+        "n": 64,
+        "raw_bits": 1696,
+        "tokens": 842,
+        "payload_bits": 1684,
+        "dictionary_bits": 56
+      },
+      {
+        "group": 0,
+        "method": 2,
+        "n": 64,
+        "raw_bits": 1696,
+        "tokens": 500,
+        "payload_bits": 2000,
+        "dictionary_bits": 248
+      },
+      {
+        "group": 0,
+        "method": 3,
+        "n": 64,
+        "raw_bits": 1696,
+        "tokens": 500,
+        "payload_bits": 2000,
+        "dictionary_bits": 280
+      },
+      {
+        "group": 0,
+        "method": 4,
+        "n": 64,
+        "raw_bits": 1696,
+        "tokens": 763,
+        "payload_bits": 2289,
+        "dictionary_bits": 104
+      },
+      {
+        "group": 1,
+        "method": 0,
+        "n": 59,
+        "raw_bits": 4781,
+        "tokens": 4781,
+        "payload_bits": 4781,
+        "dictionary_bits": 0
+      },
+      {
+        "group": 1,
+        "method": 1,
+        "n": 59,
+        "raw_bits": 4781,
+        "tokens": 2157,
+        "payload_bits": 4314,
+        "dictionary_bits": 56
+      },
+      {
+        "group": 1,
+        "method": 2,
+        "n": 59,
+        "raw_bits": 4781,
+        "tokens": 1214,
+        "payload_bits": 4856,
+        "dictionary_bits": 248
+      },
+      {
+        "group": 1,
+        "method": 3,
+        "n": 59,
+        "raw_bits": 4781,
+        "tokens": 1214,
+        "payload_bits": 4856,
+        "dictionary_bits": 280
+      },
+      {
+        "group": 1,
+        "method": 4,
+        "n": 59,
+        "raw_bits": 4781,
+        "tokens": 1922,
+        "payload_bits": 5766,
+        "dictionary_bits": 104
+      }
+    ]
+  },
+  "measurement": {
+    "user_cpu_seconds": 0,
+    "system_cpu_seconds": 0,
+    "wall_seconds": 0,
+    "peak_rss_kib": 2304,
+    "exit_status": 0
+  }
+}
