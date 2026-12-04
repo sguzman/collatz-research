@@ -16,6 +16,6 @@ The public snapshot manifest inventories default branches only, not all historic
 ## Active work
 
 - [x] C01: [result memo](campaigns/C01/RESULT.md), [plan](campaigns/C01/PLAN.md). Deductive notes and finite audit complete; exact CPU/RSS unmetered; no global theorem claimed.
-- [ ] C02: [authorized plan](campaigns/C02/PLAN.md). Active. Next C02-01: establish implementation contract, toolchain availability and reproducible build approach.
+- [ ] C02: [authorized plan](campaigns/C02/PLAN.md). Active. C02-01 design documented in [implementation contract](campaigns/C02/01-contract.md); local Rust/Cargo/Nix absent, build and lock verification pending. Next C02-02: implement crate and unit tests; then verify on a capable runner.
 
-C01 audit executed twice in V8 (first wall time 336 ms; second 345 ms); exact CPU/RSS metering unavailable. C02 executable work not started. No Lean toolchain or manuscript commissioned.
+C01 audit executed twice in V8 (first wall time 336 ms; second 345 ms); exact CPU/RSS metering unavailable. C02 design started; no executable comparison run. No Lean toolchain or manuscript commissioned.
