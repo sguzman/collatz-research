@@ -90,3 +90,5 @@ assert_eq!(e.run(Map::T,Mode::First,u128::MAX,1,&mut b).outcome,Outcome::Overflo
 let mut small=Budget::new(1);assert_eq!(e.run(Map::T,Mode::First,27,111,&mut small).outcome,Outcome::BudgetExhausted);assert_eq!(small.logical,1);
 }
 }
+
+pub mod grammar;
