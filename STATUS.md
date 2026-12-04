@@ -32,6 +32,8 @@ C01 audit executed twice in V8 (first wall time 336 ms; second 345 ms); exact CP
 
 - [x] C05: [final result](campaigns/C05/RESULT.md), [grid](campaigns/C05/grid.json), [visualization](campaigns/C05/grid.svg). Map audit, local analytic proofs, literature attribution and one bounded 16384-point diagnostic complete; 30204 computed grid images. Integer basin bridge remains open. No further grid runs authorized.
 
-## Authorization gate
+## Active campaign C06
 
-C06 operator theory and transforms proposed only. Obtain explicit owner authorization before starting. High recommended for conceptual design; Medium for routine work.
+- [ ] C06: [authorized plan](campaigns/C06/PLAN.md). Original budget authorized 2026-12-04 local. Initial seven-source [transform intake](campaigns/C06/01-transform-intake.md) and exact historical Dirichlet identity verified algebraically; new bounded Koopman candidate specified. Next C06-01: complete transform/domain ledger; then C06-02 operator convergence and bridge. No numerical experiment yet.
+
+High recommended for conceptual operator analysis; Medium for routine implementation.
