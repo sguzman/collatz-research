@@ -21,10 +21,20 @@ jobs:
         run: |
           rustc --version
           cargo --version
-          cargo test --offline
+          cargo test --locked --offline
       - uses: cachix/install-nix-action@v31
       - name: Nix development shell verification
         run: |
           nix flake metadata --no-write-lock-file
           cat Cargo.lock
-          nix develop --no-write-lock-file --command cargo test --offline
+          nix develop --no-write-lock-file --command cargo test --locked --offline
+      - name: Bounded comparison (pinned Nix toolchain)
+        run: |
+          nix develop --no-write-lock-file --command cargo build --release --locked --offline
+          nix develop --no-write-lock-file --command rustc --version
+          (
+            ulimit -v 524288
+            ulimit -t 600
+            ulimit -f 10240
+            /usr/bin/time -v target/release/compare
+          ) 2>&1 | tee c02-comparison.log
