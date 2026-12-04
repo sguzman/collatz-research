@@ -6,7 +6,7 @@ Budget: starts 1..10000, train 1..2000, held-out 2001..10000; historical seeds s
 
 - [x] C03-01: recover exact historical ordered dictionaries, trajectory conventions and suffix-test provenance; identify unresolved Out references without guessing.
 - [x] C03-02 (native and pinned Nix unit tests passed): implement reversible ordered replacements and exact affine labels, bounded work ledger, edge tests and simple baselines.
-- [ ] C03-03 (historical experiment passed; learned dictionary pending): run historical dictionary/suffix checks on bounded corpus; freeze train-only learned dictionary and evaluate held-out starts if budget permits. Report actual nonoverlapping savings and dictionary storage.
+- [ ] C03-03 (historical experiment passed; one-shot learned comparison submitted): run historical dictionary/suffix checks on bounded corpus; freeze train-only learned dictionary and evaluate held-out starts if budget permits. Report actual nonoverlapping savings and dictionary storage.
 - [ ] C03-04: arithmetic interpretation, counterexamples, limitations and final result.
 
 Operational rule: charge symbols examined by trajectory encoding, scans, replacement and expansion, including repeated passes; document counting precisely before execution. No free unbounded preprocessing. Prior C02 comparison cannot be rerun under its closed budget. Disable that workflow's experiment step before modifying source. Use pinned Nix/Rust and separate C03 execution gate; no automatic full research run on every push. Preserve exact source anchors, distinguish historical reproduction from new methods, and never infer universal termination from a corpus of terminating trajectories.

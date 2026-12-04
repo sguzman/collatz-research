@@ -1,0 +1,29 @@
+name: C03 learned grammar experiment
+on:
+  push:
+    paths:
+      - '.github/workflows/c03-learned-once.yml'
+permissions:
+  contents: read
+jobs:
+  learn:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: cachix/install-nix-action@v31
+      - name: Build pinned learner
+        run: nix develop --no-write-lock-file --command rustc --edition=2021 --crate-name collatz_substrate --crate-type rlib src/lib.rs -O -o /tmp/libcollatz_substrate.rlib
+      - name: Build experiment
+        run: nix develop --no-write-lock-file --command rustc --edition=2021 -O campaigns/C03/learn.rs --extern collatz_substrate=/tmp/libcollatz_substrate.rlib -o /tmp/c03-learn
+      - name: Execute once
+        shell: bash
+        run: |
+          set -euo pipefail
+          (
+            ulimit -v 1048576
+            ulimit -t 600
+            ulimit -f 10240
+            /usr/bin/time -v /tmp/c03-learn
+          ) 2>&1 | tee learned.log
