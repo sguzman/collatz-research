@@ -1,0 +1,8 @@
+{
+  "commit": "4e566d5b1bb3eb54a052c5fe8359ef6379a888c4",
+  "run_id": 47253735964,
+  "job_id": 144775690325,
+  "runtime": "Rust 1.95.0, pinned Nix, release",
+  "result": {"seed":"7640891576956012809","requested_contiguous":10000,"requested_seeded":10000,"fully_compared_contiguous":5704,"fully_compared_seeded":5704,"pairs":102718,"logical_transitions":9880032,"physical_reference":4940016,"physical_optimized":2061780,"cache_hits":51342,"outcomes_reached_fixed_censored_overflow_invalid_budget":[51359, 51359, 0, 0, 0, 0],"pairs_by_map_T_S_A_G_U":[22818, 22818, 22818, 22816, 11448],"pairs_by_mode_first_fixed":[51359, 51359]},
+  "measurement": {"user_cpu_seconds":0.12,"system_cpu_seconds":0.00,"wall_seconds":0.12,"peak_rss_kib":4308,"exit_status":0}
+}

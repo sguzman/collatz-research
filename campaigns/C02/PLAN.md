@@ -6,7 +6,7 @@ Budget: starting integers 1..100,000, ≤10,000 steps per start, ≤10 million a
 
 - [x] C02-01 (native and pinned Nix CI passed; both lockfiles persisted): Rust/Nix toolchain and precise result schema from C01 conventions; independent reference and optimized implementation design.
 - [x] C02-02 (initial library/tests passed in native and Nix CI): implement exact checked stepping, first-hit/fixed-length modes, parity encoding and safe completed-tail cache; edge tests.
-- [ ] C02-03 (comparison runner implemented, execution pending): bounded deterministic comparison with contiguous and seeded samples; record environment, seed, ranges, caps, actual resource usage and failures.
+- [x] C02-03 (bounded comparison passed; see [evidence](03-comparison-result.md)): bounded deterministic comparison with contiguous and seeded samples; record environment, seed, ranges, caps, actual resource usage and failures.
 - [ ] C02-04: result memo and reproducibility instructions; stop at acceptance or documented blocker.
 
 No paper, Lean or C03 activation implied.
