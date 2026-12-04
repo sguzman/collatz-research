@@ -1,0 +1,523 @@
+{
+  "repository": "sguzman/articles",
+  "ref": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+  "paths": [
+    {
+      "path": ".gitignore",
+      "sha": "3c2ec524916ca286e9c5275472a92baf8072479a",
+      "disposition": "administrative/configuration or empty; not inspected"
+    },
+    {
+      "path": ".vscode/settings.json",
+      "sha": "231c4d4870fc93619390d5996a3e664266ec68dc",
+      "disposition": "administrative/configuration or empty; not inspected"
+    },
+    {
+      "path": "LICENSE",
+      "sha": "fdddb29aa445bf3d6a5d843d6dd77e10a9f99657",
+      "disposition": "administrative/configuration or empty; not inspected"
+    },
+    {
+      "path": "README.md",
+      "sha": "42fa8af3f87d7af9591b155df04de9d6a1b9d435",
+      "disposition": "B0-15 screened, no direct match"
+    },
+    {
+      "path": "data/.gitignore",
+      "sha": "9a6ce9907e5e5c45e4735a6a6eb65ef96585c9da",
+      "disposition": "administrative/configuration or empty; not inspected"
+    },
+    {
+      "path": "data/done/aggression-as-iteration-rate/Tectonic.toml",
+      "sha": "4d99eec8aa79854c051ed24f761ffe00920a4fb6",
+      "disposition": "administrative/configuration or empty; not inspected"
+    },
+    {
+      "path": "data/done/aggression-as-iteration-rate/articles.yaml",
+      "sha": "c9ea917e3372f73e9dcd6e846032499adb64d28f",
+      "disposition": "administrative/configuration or empty; not inspected"
+    },
+    {
+      "path": "data/done/aggression-as-iteration-rate/build/aggression-as-iteration-rate/aggression-as-iteration-rate.pdf",
+      "sha": "d95c46ff7e542510834766983088481fcb9b987b",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/aggression-as-iteration-rate/build/default/default.pdf",
+      "sha": "e78f466b530b99537fe314b3b33d92670cd658b7",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/aggression-as-iteration-rate/output/aggression-as-iteration-rate.md",
+      "sha": "d49eed6e8706f4d0afdc8ce29072077080f624f5",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/aggression-as-iteration-rate/src/_postamble.tex",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "disposition": "administrative/configuration or empty; not inspected"
+    },
+    {
+      "path": "data/done/aggression-as-iteration-rate/src/_preamble.tex",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "disposition": "administrative/configuration or empty; not inspected"
+    },
+    {
+      "path": "data/done/aggression-as-iteration-rate/src/index.tex",
+      "sha": "6ba97ae349ad3f2036b307e8ee1b03a21d9d3f38",
+      "disposition": "B0-14 screened"
+    },
+    {
+      "path": "data/done/death-by-manager/Tectonic.toml",
+      "sha": "c5466576ea5ee06443ce0318b05b9f30095ef699",
+      "disposition": "administrative/configuration or empty; not inspected"
+    },
+    {
+      "path": "data/done/death-by-manager/articles.yaml",
+      "sha": "5eba44a6d4a182d308af0ea225800734a35587fd",
+      "disposition": "administrative/configuration or empty; not inspected"
+    },
+    {
+      "path": "data/done/death-by-manager/build/death-by-manager/death-by-manager.pdf",
+      "sha": "7792147db091ecbdb0e69d28bc02173fa6ab53ad",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/death-by-manager/output/death-by-manager.md",
+      "sha": "39a95ac29ff078396d4006b4c8f40515dcde5464",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/death-by-manager/src/_postamble.tex",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "disposition": "administrative/configuration or empty; not inspected"
+    },
+    {
+      "path": "data/done/death-by-manager/src/_preamble.tex",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "disposition": "administrative/configuration or empty; not inspected"
+    },
+    {
+      "path": "data/done/death-by-manager/src/index.tex",
+      "sha": "91facf2978d2d105f19d77a8e3c5e2d30af34f39",
+      "disposition": "B0-15 screened, no direct match"
+    },
+    {
+      "path": "data/done/iterated-function-algebra/Tectonic.toml",
+      "sha": "f6273780c1f0ccc62efacd2d254e3922ce8fc73c",
+      "disposition": "administrative/configuration or empty; not inspected"
+    },
+    {
+      "path": "data/done/iterated-function-algebra/articles.yaml",
+      "sha": "f522cfe95534d33f99b4d6bb74b5926e7a56f098",
+      "disposition": "administrative/configuration or empty; not inspected"
+    },
+    {
+      "path": "data/done/iterated-function-algebra/build/default/default.pdf",
+      "sha": "35d47fc15b0c19f9481cd04e3a270efb4f409444",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/iterated-function-algebra/output/iterated-function-algebra.md",
+      "sha": "6cbbd4c6d4839f36cd814b393337c0d2ab2b05b1",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/iterated-function-algebra/src/_postamble.tex",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "disposition": "administrative/configuration or empty; not inspected"
+    },
+    {
+      "path": "data/done/iterated-function-algebra/src/_preamble.tex",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "disposition": "administrative/configuration or empty; not inspected"
+    },
+    {
+      "path": "data/done/iterated-function-algebra/src/index.tex",
+      "sha": "1de2a9ec8f4c146302c978d1be7bbc6cdeb81175",
+      "disposition": "B0-14 screened"
+    },
+    {
+      "path": "data/done/template.yaml",
+      "sha": "4473145be7bf696bf887f006688f19d232867c9c",
+      "disposition": "administrative/configuration or empty; not inspected"
+    },
+    {
+      "path": "data/done/truth-as-process/articles.yaml",
+      "sha": "2fcb651d0b5caa7fc1eace2c24908ecf31ef74ec",
+      "disposition": "administrative/configuration or empty; not inspected"
+    },
+    {
+      "path": "data/done/truth-as-process/output/truth-as-process.biblatex",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/truth-as-process/output/truth-as-process.bibtex",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/truth-as-process/output/truth-as-process.commonmark",
+      "sha": "2258a9ba6eacf917f19e9b80d1c8b98dd012c0a2",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/truth-as-process/output/truth-as-process.docbook",
+      "sha": "03379ec4a44fc2712b7ad655faa4870210e6a441",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/truth-as-process/output/truth-as-process.docx",
+      "sha": "a46ac31b40b9be7b50bdb031f7ecacb864a48e48",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/truth-as-process/output/truth-as-process.epub",
+      "sha": "8910b43aa07a12aec33f1b7e2815d8d58f77ef38",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/truth-as-process/output/truth-as-process.gfm",
+      "sha": "2258a9ba6eacf917f19e9b80d1c8b98dd012c0a2",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/truth-as-process/output/truth-as-process.html",
+      "sha": "feb9d8d59b21ad9daf75b1c62c35394bc7ee2433",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/truth-as-process/output/truth-as-process.latex",
+      "sha": "7e40c6019a819ebb9ec912a609744cb401e999a9",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/truth-as-process/output/truth-as-process.markdown",
+      "sha": "d74938a29a9bc4c9609d0ed06c360dcdc777fe2e",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/truth-as-process/output/truth-as-process.md",
+      "sha": "e4950b990fb401d9bb8d002e8e403df0ada274a7",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/truth-as-process/output/truth-as-process.mediawiki",
+      "sha": "31f56622a1126524dc203c8825aa964b4daebbc6",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/truth-as-process/output/truth-as-process.odt",
+      "sha": "ed045792f3b7d9de0026f17316fae65d682b0a90",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/truth-as-process/output/truth-as-process.org",
+      "sha": "4ac37c2fe89238ae09a0fc4735dea3b83cac86ea",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/truth-as-process/output/truth-as-process.pdf",
+      "sha": "871e8f002ead481d2f82f7b57cfdc8a5d71249e5",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/truth-as-process/output/truth-as-process.plain",
+      "sha": "b316bf5268065299af1b522230b4061c118e917e",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/truth-as-process/output/truth-as-process.rtf",
+      "sha": "a9a4d7a9515b7247ffb75208f17fbf327ca48169",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/truth-as-process/output/truth-as-process.tex",
+      "sha": "d641024a8d14a16fc2731c6d0565afd2fe5ad78a",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/truth-as-process/truth-as-process.org",
+      "sha": "33ef49b7320461e9e591d03f9c67b177d94344b4",
+      "disposition": "B0-14 screened"
+    },
+    {
+      "path": "data/done/what-is-an-inclusive-institution/articles.yaml",
+      "sha": "4918ee9c4e6da712fe9bf50abaf2884de33774c1",
+      "disposition": "administrative/configuration or empty; not inspected"
+    },
+    {
+      "path": "data/done/what-is-an-inclusive-institution/output/what-is-an-inclusive-institution.md.biblatex",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/what-is-an-inclusive-institution/output/what-is-an-inclusive-institution.md.bibtex",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/what-is-an-inclusive-institution/output/what-is-an-inclusive-institution.md.commonmark",
+      "sha": "9388cf5e9a81e610fc1c32d720bf662d2b662b65",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/what-is-an-inclusive-institution/output/what-is-an-inclusive-institution.md.docbook",
+      "sha": "28309ed29f45e96e5ab1ecbebdfc83746a99d376",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/what-is-an-inclusive-institution/output/what-is-an-inclusive-institution.md.docx",
+      "sha": "b582bf81cebfd5a3d0b7a7b2027fab83e2693206",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/what-is-an-inclusive-institution/output/what-is-an-inclusive-institution.md.epub",
+      "sha": "c5995720e371df52b8c0e5a83ec8d3bb87de4832",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/what-is-an-inclusive-institution/output/what-is-an-inclusive-institution.md.gfm",
+      "sha": "9388cf5e9a81e610fc1c32d720bf662d2b662b65",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/what-is-an-inclusive-institution/output/what-is-an-inclusive-institution.md.html",
+      "sha": "b668c27acf4e1409a666c15f9b87ca2f2d5d8d6a",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/what-is-an-inclusive-institution/output/what-is-an-inclusive-institution.md.latex",
+      "sha": "711eff90a849a28c5d0085ab49250a6ba5b8d590",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/what-is-an-inclusive-institution/output/what-is-an-inclusive-institution.md.markdown",
+      "sha": "8be0aaccd967c40d5df74ce7cf199cc8de0edf3e",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/what-is-an-inclusive-institution/output/what-is-an-inclusive-institution.md.mediawiki",
+      "sha": "0c819c1e875913fc503db500de88c204e1e74e56",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/what-is-an-inclusive-institution/output/what-is-an-inclusive-institution.md.odt",
+      "sha": "ccd5392c19607d91e64e0309a96a673b63bc64a3",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/what-is-an-inclusive-institution/output/what-is-an-inclusive-institution.md.org",
+      "sha": "95164209716efbcdecab819b7de209da4abb8d9c",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/what-is-an-inclusive-institution/output/what-is-an-inclusive-institution.md.pdf",
+      "sha": "ced284db5c3fa5f2f9dce2fcc47f943d66a4ba0c",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/what-is-an-inclusive-institution/output/what-is-an-inclusive-institution.md.plain",
+      "sha": "30cc52fe3a8cac3bf1e96c0ccf6711cedeb25e09",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/what-is-an-inclusive-institution/output/what-is-an-inclusive-institution.md.rtf",
+      "sha": "d20530edef09dfdce86c46ee6f282b9b3589077a",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/what-is-an-inclusive-institution/what-is-an-inclusive-institution.md",
+      "sha": "4ed5ead4c575a11c4bdf7384aa6236b67167cb54",
+      "disposition": "B0-15 screened, no direct match"
+    },
+    {
+      "path": "data/done/what-is-an-inclusive-institution/what-is-an-inclusive-institution.yaml",
+      "sha": "94decaf18ce6c836dc37403ff6bacdcaef423306",
+      "disposition": "administrative/configuration or empty; not inspected"
+    },
+    {
+      "path": "data/done/what-is-in-a-book/articles.yaml",
+      "sha": "8680c46e380f1e8eec63e47b64ad0e188f20ee50",
+      "disposition": "administrative/configuration or empty; not inspected"
+    },
+    {
+      "path": "data/done/what-is-in-a-book/output/what-is-in-a-book.md",
+      "sha": "9d95ef189d5742f59a1ba2b38dc9e3c60f214443",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/what-is-in-a-book/output/what-is-in-a-book.pdf",
+      "sha": "544119c5c11d0f6d08ac4593940dd437e297d23f",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/done/what-is-in-a-book/what-is-in-a-book.tex",
+      "sha": "8414142cee4125a08c9bfa79da51224ea59827bb",
+      "disposition": "B0-15 screened, no direct match"
+    },
+    {
+      "path": "data/drafts/anti-society-and-its-malcontents/anti-society-and-its-malcontents.pdf",
+      "sha": "fe483044b9361b1090523362750e51f0458ff447",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/drafts/anti-society-and-its-malcontents/anti-society-and-its-malcontents.tex",
+      "sha": "2f591a663e45de9aa36bb99aa300192a18203090",
+      "disposition": "B0-15 screened, no direct match"
+    },
+    {
+      "path": "data/drafts/evolution-and-you/dealing_with_ambiguity.tex",
+      "sha": "2c8987d621fd09063b948fda5a975424644577dc",
+      "disposition": "B0-15 screened, no direct match"
+    },
+    {
+      "path": "data/drafts/evolution-and-you/misery_of_students.tex",
+      "sha": "ed4e7a16e5c953246a92c92e2fc1b915a0753e31",
+      "disposition": "B0-15 screened, no direct match"
+    },
+    {
+      "path": "data/drafts/left-is-relative/truth-as-process.pdf",
+      "sha": "944cf27c209acfe4d92a3629621c0e22f0574923",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/drafts/left-is-relative/truth-as-process.tex",
+      "sha": "380bf54da48717f081961ae285735de5d0d7aa14",
+      "disposition": "B0-15 screened, no direct match"
+    },
+    {
+      "path": "data/drafts/material-theory/misery_of_students.pdf",
+      "sha": "53a6b3e115b683b10e7f94170a22b30e59d66d73",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/drafts/material-theory/misery_of_students.tex",
+      "sha": "d91dbc32b7cfc221861acfc42533439a62dd0294",
+      "disposition": "B0-15 screened, no direct match"
+    },
+    {
+      "path": "data/drafts/misery-of-students/misery_of_students.pdf",
+      "sha": "0f4ef6941cb216758cd88f5a631faa29b6426cde",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/drafts/misery-of-students/misery_of_students.tex",
+      "sha": "5d565a94bf7d590c633ab9b0e7773c01855d33e1",
+      "disposition": "B0-15 screened, no direct match"
+    },
+    {
+      "path": "data/drafts/praxis-for-ambiguity/literary/praxis-for-ambiguity.tex",
+      "sha": "93910304a3a345165404fe94c9fd0984bd85c6f1",
+      "disposition": "B0-15 screened, no direct match"
+    },
+    {
+      "path": "data/drafts/praxis-for-ambiguity/simple/praxis-for-ambiguity - Copy.tex",
+      "sha": "93910304a3a345165404fe94c9fd0984bd85c6f1",
+      "disposition": "exact duplicate",
+      "canonical": "data/drafts/praxis-for-ambiguity/literary/praxis-for-ambiguity.tex"
+    },
+    {
+      "path": "data/drafts/praxis-for-ambiguity/simple/praxis-for-ambiguity.simple.tex",
+      "sha": "93910304a3a345165404fe94c9fd0984bd85c6f1",
+      "disposition": "exact duplicate",
+      "canonical": "data/drafts/praxis-for-ambiguity/literary/praxis-for-ambiguity.tex"
+    },
+    {
+      "path": "data/drafts/que-es-matematica/que-es-matematica.pdf",
+      "sha": "e135ffe5bc1673d778eb7521845ef308612c5fae",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/drafts/que-es-matematica/que-es-matematica.tex",
+      "sha": "d0f0adc95e478b5a4d30f40ebd4d966850d8973e",
+      "disposition": "B0-15 screened, no direct match"
+    },
+    {
+      "path": "data/drafts/the-genius-of-symbols/.#the-genius-of-symbols.org",
+      "sha": "821a61514a52792f789dcb801377580d4883be8b",
+      "disposition": "administrative/configuration or empty; not inspected"
+    },
+    {
+      "path": "data/drafts/the-genius-of-symbols/the-genius-of-symbols.org",
+      "sha": "0c12b08d9b6765ecec9717faca1bd5f5f9cc7f23",
+      "disposition": "B0-15 screened, no direct match"
+    },
+    {
+      "path": "data/drafts/the-utopia-within/Tectonic.toml",
+      "sha": "918da156407aaa757186b23a7f2f3f6fbe1f6b22",
+      "disposition": "administrative/configuration or empty; not inspected"
+    },
+    {
+      "path": "data/drafts/the-utopia-within/build/default/default.pdf",
+      "sha": "037019ed087ef3b218af5efd1d3a3e8190eca667",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/drafts/the-utopia-within/build/the-utopia-within/the-utopia-within.pdf",
+      "sha": "258597d462e478cca9d5434ad5454efea66efb72",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/drafts/the-utopia-within/src/_postamble.tex",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "disposition": "administrative/configuration or empty; not inspected"
+    },
+    {
+      "path": "data/drafts/the-utopia-within/src/_preamble.tex",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "disposition": "administrative/configuration or empty; not inspected"
+    },
+    {
+      "path": "data/drafts/the-utopia-within/src/index.tex",
+      "sha": "04762a1c28745e3bac4d4fdc990ffbab3db20115",
+      "disposition": "B0-15 screened, no direct match"
+    },
+    {
+      "path": "data/trash-bin/math-as-divinely-inspired/math-as-divinely-inspired.org",
+      "sha": "89f2d91f64310b6d57e12b2a45b96c431ac036cf",
+      "disposition": "B0-15 screened, no direct match"
+    },
+    {
+      "path": "data/trash-bin/math-as-divinely-inspired/math-as-divinely-inspired.pdf",
+      "sha": "01fb074b2b9c88e72e76125a4de8f9a6f535b50b",
+      "disposition": "derivative or alternate artifact; not inspected"
+    },
+    {
+      "path": "data/trash-bin/math-as-divinely-inspired/math-as-divinely-inspired.tex",
+      "sha": "3d576ec45b2e7de015e7b394de62653b301e33d5",
+      "disposition": "B0-15 screened, no direct match"
+    },
+    {
+      "path": "notes/cs.md",
+      "sha": "98d54404169260a0bb218b36b234351e69621ad2",
+      "disposition": "B0-14 screened"
+    },
+    {
+      "path": "notes/math-brags.md",
+      "sha": "d5594f722b21f35a289516e40f639a3b99bb1444",
+      "disposition": "B0-14 screened"
+    },
+    {
+      "path": "notes/math.md",
+      "sha": "2e701bdaf11b765a50232a48c8b82f2a46ed0616",
+      "disposition": "B0-14 screened"
+    },
+    {
+      "path": "notes/reading-stuff.md",
+      "sha": "9790adf85888a60d50913c552cff8a4ad3798785",
+      "disposition": "B0-14 screened"
+    },
+    {
+      "path": "notes/to-research.md",
+      "sha": "f18278314e9ef8b68725b41fa8717bf34258cc01",
+      "disposition": "B0-14 screened"
+    },
+    {
+      "path": "notes/treatise.md",
+      "sha": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+      "disposition": "B0-14 screened"
+    }
+  ]
+}
