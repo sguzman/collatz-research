@@ -1,6 +1,6 @@
 # Project state — 2026-12-03
 
-Phase B0 COMPLETE. Owner explicitly authorized C01 and C02 with proposed initial budgets on 2026-12-03 local time. C01 and C02 complete at bounded scope. Owner explicitly authorized C03 with proposed initial budget on 2026-12-03 local. C03 active; C04–C06 remain proposed only.
+Phase B0 COMPLETE. Owner explicitly authorized C01 and C02 with proposed initial budgets on 2026-12-03 local time. C01 and C02 complete at bounded scope. Owner explicitly authorized C03 with proposed initial budget on 2026-12-03 local. C03 complete at bounded scope; C04–C06 remain proposed only.
 
 - [x] Identify public source repositories, inspect default-branch trees and pin snapshots.
 - [x] Inspect dedicated Collatz README (prior conversation), historical idea lists in math-research and articles, and portfolio summaries.
@@ -20,6 +20,10 @@ The public snapshot manifest inventories default branches only, not all historic
 
 C01 audit executed twice in V8 (first wall time 336 ms; second 345 ms); exact CPU/RSS metering unavailable. C02 complete; native and pinned Nix CI passed, including locked Cargo and bounded comparison. Exact cumulative setup/test CPU/RSS not metered. No Lean toolchain or manuscript commissioned.
 
-## Active campaign C03
+## Completed campaign C03
 
-- [ ] C03: [authorized plan](campaigns/C03/PLAN.md). C03-01 complete: [historical dictionary reconstruction](campaigns/C03/01-dictionaries.md) and [registry](campaigns/C03/dictionaries.json). C03-02 grammar engine unit tests passed native and Nix CI (47258097762). Historical corpus harness implemented, [protocol](campaigns/C03/03A-protocol.md); build verification passed (CI 47260030716). Historical experiment passed (47261234694); [results](campaigns/C03/03A-results.md). 143 complete starts, 6 non-short suffix counterexamples, 2999997 symbols. Learned experiment passed with bounded stop (47264145472): 64 training, 59 held-out, empty learned dictionary; [results](campaigns/C03/03B-results.md). Combined conservative ledger 4949997/5000000. Next C03-04: explain fixed-width first-rule barrier, derive arithmetic implications and close without further experiments. C02 experiment disabled in CI; no additional C02 runs authorized.
+- [x] C03: [final result](campaigns/C03/RESULT.md). Historical suffix reconstruction falsified by six exceptions; A/B held-out savings; empty learned dictionary explained by first-rule barrier. Conservative ledger 4949997/5000000. No further C03 runs authorized.
+
+## Authorization gate
+
+Recommend C04, original proposal budget. C04–C06 require explicit owner selection. Medium reasoning preferred for routine implementation; recommend High for major architecture, proof or difficult conceptual review when warranted.
