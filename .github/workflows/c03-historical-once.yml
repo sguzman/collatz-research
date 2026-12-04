@@ -1,0 +1,27 @@
+name: C03 historical experiment
+on:
+  push:
+    paths:
+      - '.github/workflows/c03-historical-once.yml'
+permissions:
+  contents: read
+jobs:
+  historical:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: cachix/install-nix-action@v31
+      - name: Build pinned Rust runner
+        run: nix develop --no-write-lock-file --command cargo build --release --locked --offline --bin grammar_historical
+      - name: Execute historical comparison
+        shell: bash
+        run: |
+          set -euo pipefail
+          (
+            ulimit -v 1048576
+            ulimit -t 600
+            ulimit -f 10240
+            /usr/bin/time -v target/release/grammar_historical
+          ) 2>&1 | tee historical.log
