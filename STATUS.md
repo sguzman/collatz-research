@@ -28,8 +28,10 @@ C01 audit executed twice in V8 (first wall time 336 ms; second 345 ms); exact CP
 
 - [x] C04: [final result](campaigns/C04/RESULT.md), [full aggregate](campaigns/C04/results.json). 8000/8000 reached, exact controls passed, 910329/10000000 transitions. Fitted valuation improvement reverses on novel unique odd states; 90.9712% shared train/test source visits. No further C04 runs authorized.
 
-## Active campaign C05
+## Completed campaign C05
 
-- [ ] C05: [authorized plan](campaigns/C05/PLAN.md). Original budget authorized 2026-12-04 local. C05-01 complete: [map catalog](campaigns/C05/01-map-catalog.md) and exact finite audit (1536 agreement and 1536 convention checks). C05-02 complete: [local dynamics and bridge](campaigns/C05/02-local-dynamics.md), explicit attracting complex disks, infinite positive noninteger fixed-point obstruction, alternative interpolation with repelling integer cycle, exact basin inclusion equivalence. C05-03A: [predeclared protocol](campaigns/C05/03-protocol.md) and isolated Rust diagnostic written; build-only CI gate added. C05-03B: [build and execution gate](campaigns/C05/03B-execution.md), 4/4 control tests passed (run 47384560050), release compiled, runner blob unchanged. One-shot grid workflow submitted. Next verify exact-commit experiment output and resource accounting, persist all rows and summary, then close. [Literature cross-check](campaigns/C05/literature-crosscheck.md) added: formula documented in 2013 literature and owner's 2020 commits; November 2026 preprint overlaps derivative and multiplier; adapted all-integer-cycle attraction proof recorded. C06 proposed only. No grid results verified yet.
+- [x] C05: [final result](campaigns/C05/RESULT.md), [grid](campaigns/C05/grid.json), [visualization](campaigns/C05/grid.svg). Map audit, local analytic proofs, literature attribution and one bounded 16384-point diagnostic complete; 30204 computed grid images. Integer basin bridge remains open. No further grid runs authorized.
 
-High conceptual work complete; Medium recommended for bounded numerical implementation. Escalate if unexpected proof issues.
+## Authorization gate
+
+C06 operator theory and transforms proposed only. Obtain explicit owner authorization before starting. High recommended for conceptual design; Medium for routine work.
