@@ -1,6 +1,6 @@
 # Project state — 2026-12-03
 
-Phase B0 COMPLETE. Owner explicitly authorized C01 and C02 with proposed initial budgets on 2026-12-03 local time. C01 active; C02 authorized, queued behind C01 map conventions. C03–C06 remain proposed only.
+Phase B0 COMPLETE. Owner explicitly authorized C01 and C02 with proposed initial budgets on 2026-12-03 local time. C01 complete at bounded audit scope; C02 active. C03–C06 remain proposed only.
 
 - [x] Identify public source repositories, inspect default-branch trees and pin snapshots.
 - [x] Inspect dedicated Collatz README (prior conversation), historical idea lists in math-research and articles, and portfolio summaries.
@@ -15,7 +15,7 @@ The public snapshot manifest inventories default branches only, not all historic
 
 ## Active work
 
-- [ ] C01: [authorized plan](campaigns/C01/PLAN.md). C01-01 complete: [map and parity-word deductive notes](campaigns/C01/01-map-and-words.md). C01-02 complete: [inverse edges, cycles and parity-axiom audit](campaigns/C01/02-inverse-cycles-axioms.md). C01-03 complete: [bounded audit](campaigns/C01/03-bounded-audit.md), all assertions passed. Next C01-04: result memo and C02 handoff.
-- [ ] C02: [authorized plan](campaigns/C02/PLAN.md). Queued; implement reference and optimized exact trajectory tools after C01 conventions; test and record budget usage.
+- [x] C01: [result memo](campaigns/C01/RESULT.md), [plan](campaigns/C01/PLAN.md). Deductive notes and finite audit complete; exact CPU/RSS unmetered; no global theorem claimed.
+- [ ] C02: [authorized plan](campaigns/C02/PLAN.md). Active. Next C02-01: establish implementation contract, toolchain availability and reproducible build approach.
 
 C01 audit executed twice in V8 (first wall time 336 ms; second 345 ms); exact CPU/RSS metering unavailable. C02 executable work not started. No Lean toolchain or manuscript commissioned.

@@ -1,6 +1,6 @@
 # C02 — Reproducible trajectory substrate
 
-Status: AUTHORIZED, queued behind C01 map conventions. Owner authorization: explicit approval with proposed initial budgets, 2026-12-03 local. Scope and acceptance criteria: [C02 proposal](../PROPOSALS.md#c02--reproducible-trajectory-substrate).
+Status: ACTIVE; C01 bounded audit complete. Owner authorization: explicit approval with proposed initial budgets, 2026-12-03 local. Scope and acceptance criteria: [C02 proposal](../PROPOSALS.md#c02--reproducible-trajectory-substrate).
 
 Budget: starting integers 1..100,000, ≤10,000 steps per start, ≤10 million aggregate steps (including independent comparisons), cumulative ≤30 CPU-minutes, ≤512 MiB working memory, ≤100 MiB output. CPU only. Stop at first cap or mismatch and report actual coverage. No record-scale search, GPU, large downloads or automatic budget increase.
 
