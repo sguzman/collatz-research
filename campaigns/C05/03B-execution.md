@@ -1,0 +1,7 @@
+# C05-03B — Build verification and one-shot launch
+
+Build at 4b41adfc0f93b06caf85c944a76f5781918c52ee, Actions [run 47384560050](https://github.com/sguzman/collatz-research/actions/runs/47384560050), job 145221341375: all 4 fixed control tests passed (disk_controls, geometry, integer_and_conjugate, outcomes), optimized compile succeeded. Independently retrieved current and tested source and verified identical blob 342043bc5b4cc22042a41c99116283f4b9737320 and content. No grid executed in that workflow.
+
+The literature cross-check is complete and the owner reports both correspondence emails sent; no response is required to continue C05 and no correspondence content is imported here. No additional novelty claim or scope expansion.
+
+Separate c05-experiment-once.yml activates the one predeclared grid in [03-protocol.md](03-protocol.md), push of its own path only, run_attempt==1. The process address-space cap is 512 MiB, CPU limit 25 minutes, workflow timeout 30 minutes. No adaptive refinement or automatic retry. GNU time reports process resource consumption, not separately metered build/setup CPU/RSS. Maximum 16,384 points * 100 computed images, plus fixed controls; classes are numerical disk-entry, large-modulus threshold, nonfinite and unresolved, not certified global basin/escape memberships. Preserve all 128 rows and summary, verify independent counts and symmetry before synthesis. No result yet asserted.
