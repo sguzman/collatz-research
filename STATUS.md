@@ -1,6 +1,6 @@
 # Project state — 2026-12-03
 
-Phase B0 COMPLETE. Owner explicitly authorized C01 and C02 with proposed initial budgets on 2026-12-03 local time. C01 complete at bounded audit scope; C02 active. C03–C06 remain proposed only.
+Phase B0 COMPLETE. Owner explicitly authorized C01 and C02 with proposed initial budgets on 2026-12-03 local time. C01 and C02 complete at bounded scope. Awaiting owner selection for C03–C06; none authorized.
 
 - [x] Identify public source repositories, inspect default-branch trees and pin snapshots.
 - [x] Inspect dedicated Collatz README (prior conversation), historical idea lists in math-research and articles, and portfolio summaries.
@@ -16,6 +16,10 @@ The public snapshot manifest inventories default branches only, not all historic
 ## Active work
 
 - [x] C01: [result memo](campaigns/C01/RESULT.md), [plan](campaigns/C01/PLAN.md). Deductive notes and finite audit complete; exact CPU/RSS unmetered; no global theorem claimed.
-- [ ] C02: [authorized plan](campaigns/C02/PLAN.md). Active. C02-01 design documented in [implementation contract](campaigns/C02/01-contract.md); local Rust/Cargo/Nix absent, build and lock verification pending. C02-02 initial Rust library and unit tests committed; GitHub Actions Rust/Nix workflow added. Native and Nix unit tests passed on run 47253049210. Persisted CI-generated flake.lock; Locked Nix CI passed on run 47253444679; actual Cargo.lock recovered from logs and committed. Comparative runner added; comparison passed on run 47253735964: 102718 pairs, zero mismatch, 9880032 logical transitions. Next C02-04: final result and reproducibility instructions; no additional comparison run.
+- [x] C02: [final result](campaigns/C02/RESULT.md), [plan](campaigns/C02/PLAN.md). Locked Rust/Nix CI and bounded comparison passed: 102718 pairs, zero mismatch, 9880032 logical transitions. No further C02 computation authorized.
 
-C01 audit executed twice in V8 (first wall time 336 ms; second 345 ms); exact CPU/RSS metering unavailable. C02 library implemented; Native and pinned Nix CI passed, including locked Cargo and bounded comparison. No Lean toolchain or manuscript commissioned.
+C01 audit executed twice in V8 (first wall time 336 ms; second 345 ms); exact CPU/RSS metering unavailable. C02 complete; native and pinned Nix CI passed, including locked Cargo and bounded comparison. Exact cumulative setup/test CPU/RSS not metered. No Lean toolchain or manuscript commissioned.
+
+## Next authorization gate
+
+C01+C02 accepted at bounded scope. Recommend C03 (grammar compression with exact arithmetic semantics), original proposed budget in campaigns/PROPOSALS.md. C03–C06 require explicit owner selection. No additional runs, papers or Lean work authorized.

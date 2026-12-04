@@ -1,6 +1,6 @@
 # B0-17 — Proposed original research campaigns
 
-Date: 2026-12-03 (local). Status: C01 complete at bounded audit scope; C02 active (see their PLAN.md files); C03–C06 PROPOSED only. Original budgets retained. These plans are AI-assisted editorial proposals informed by the owner's historical research, not historical claims or demonstrations of novelty. See [synthesis](../archive/B0-16-historical-synthesis.md), [registry](../registry/approaches.md), and [research protocol](../docs/RESEARCH.md).
+Date: 2026-12-03 (local). Status: C01 and C02 complete at bounded scope (see their RESULT.md files); C03–C06 PROPOSED only. Original budgets retained. These plans are AI-assisted editorial proposals informed by the owner's historical research, not historical claims or demonstrations of novelty. See [synthesis](../archive/B0-16-historical-synthesis.md), [registry](../registry/approaches.md), and [research protocol](../docs/RESEARCH.md).
 
 ## Portfolio and recommended sequence
 
