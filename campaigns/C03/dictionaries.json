@@ -1,0 +1,460 @@
+{
+  "source": {
+    "repository": "sguzman/MathematicaMathFun",
+    "commit": "f8cd2d6bd96ec6e356c4067e959504919bccf427"
+  },
+  "dictionaries": [
+    {
+      "id": "fixed-nine",
+      "rules": [
+        [
+          "alpha",
+          [
+            "e",
+            "o",
+            "e",
+            "o",
+            "e"
+          ]
+        ],
+        [
+          "beta",
+          [
+            "e",
+            "o",
+            "e"
+          ]
+        ],
+        [
+          "gamma",
+          [
+            "alpha",
+            "o"
+          ]
+        ],
+        [
+          "delta",
+          [
+            "e",
+            "e"
+          ]
+        ],
+        [
+          "zeta",
+          [
+            "beta",
+            "beta"
+          ]
+        ],
+        [
+          "A",
+          [
+            "e",
+            "gamma"
+          ]
+        ],
+        [
+          "B",
+          [
+            "e",
+            "alpha"
+          ]
+        ],
+        [
+          "F",
+          [
+            "e",
+            "beta"
+          ]
+        ],
+        [
+          "G",
+          [
+            "e",
+            "zeta"
+          ]
+        ]
+      ],
+      "anchor": {
+        "path": "wls/enough_grammars_for_now.wls",
+        "blob": "74dc350cf0645eededfa4849e44e66356e6300ea",
+        "lines": "376–396, 830–861"
+      },
+      "status": "explicit nine-rule list; strongest candidate for unresolved Out[55] suffix test, not proven identical",
+      "expanded": [
+        {
+          "symbol": "alpha",
+          "word": "eoeoe",
+          "affine": {
+            "a": 9,
+            "b": 10,
+            "d": 8
+          }
+        },
+        {
+          "symbol": "beta",
+          "word": "eoe",
+          "affine": {
+            "a": 3,
+            "b": 2,
+            "d": 4
+          }
+        },
+        {
+          "symbol": "gamma",
+          "word": "eoeoeo",
+          "affine": {
+            "a": 27,
+            "b": 38,
+            "d": 8
+          }
+        },
+        {
+          "symbol": "delta",
+          "word": "ee",
+          "affine": {
+            "a": 1,
+            "b": 0,
+            "d": 4
+          }
+        },
+        {
+          "symbol": "zeta",
+          "word": "eoeeoe",
+          "affine": {
+            "a": 9,
+            "b": 14,
+            "d": 16
+          }
+        },
+        {
+          "symbol": "A",
+          "word": "eeoeoeo",
+          "affine": {
+            "a": 27,
+            "b": 76,
+            "d": 16
+          }
+        },
+        {
+          "symbol": "B",
+          "word": "eeoeoe",
+          "affine": {
+            "a": 9,
+            "b": 20,
+            "d": 16
+          }
+        },
+        {
+          "symbol": "F",
+          "word": "eeoe",
+          "affine": {
+            "a": 3,
+            "b": 4,
+            "d": 8
+          }
+        },
+        {
+          "symbol": "G",
+          "word": "eeoeeoe",
+          "affine": {
+            "a": 9,
+            "b": 28,
+            "d": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "fixed-ten",
+      "rules": [
+        [
+          "alpha",
+          [
+            "e",
+            "o",
+            "e",
+            "o",
+            "e"
+          ]
+        ],
+        [
+          "beta",
+          [
+            "e",
+            "o",
+            "e"
+          ]
+        ],
+        [
+          "gamma",
+          [
+            "alpha",
+            "o"
+          ]
+        ],
+        [
+          "delta",
+          [
+            "e",
+            "e"
+          ]
+        ],
+        [
+          "zeta",
+          [
+            "beta",
+            "beta"
+          ]
+        ],
+        [
+          "A",
+          [
+            "e",
+            "gamma"
+          ]
+        ],
+        [
+          "B",
+          [
+            "e",
+            "alpha"
+          ]
+        ],
+        [
+          "F",
+          [
+            "e",
+            "beta"
+          ]
+        ],
+        [
+          "G",
+          [
+            "e",
+            "zeta"
+          ]
+        ],
+        [
+          "T",
+          [
+            "delta",
+            "e",
+            "o"
+          ]
+        ]
+      ],
+      "anchor": {
+        "path": "wls/enough_grammars_for_now.wls",
+        "blob": "74dc350cf0645eededfa4849e44e66356e6300ea",
+        "lines": "925–936"
+      },
+      "status": "explicit ordered list; independently corroborated in collatz_log_stuff.wls and more_collatz_and_analysis.wls",
+      "expanded": [
+        {
+          "symbol": "alpha",
+          "word": "eoeoe",
+          "affine": {
+            "a": 9,
+            "b": 10,
+            "d": 8
+          }
+        },
+        {
+          "symbol": "beta",
+          "word": "eoe",
+          "affine": {
+            "a": 3,
+            "b": 2,
+            "d": 4
+          }
+        },
+        {
+          "symbol": "gamma",
+          "word": "eoeoeo",
+          "affine": {
+            "a": 27,
+            "b": 38,
+            "d": 8
+          }
+        },
+        {
+          "symbol": "delta",
+          "word": "ee",
+          "affine": {
+            "a": 1,
+            "b": 0,
+            "d": 4
+          }
+        },
+        {
+          "symbol": "zeta",
+          "word": "eoeeoe",
+          "affine": {
+            "a": 9,
+            "b": 14,
+            "d": 16
+          }
+        },
+        {
+          "symbol": "A",
+          "word": "eeoeoeo",
+          "affine": {
+            "a": 27,
+            "b": 76,
+            "d": 16
+          }
+        },
+        {
+          "symbol": "B",
+          "word": "eeoeoe",
+          "affine": {
+            "a": 9,
+            "b": 20,
+            "d": 16
+          }
+        },
+        {
+          "symbol": "F",
+          "word": "eeoe",
+          "affine": {
+            "a": 3,
+            "b": 4,
+            "d": 8
+          }
+        },
+        {
+          "symbol": "G",
+          "word": "eeoeeoe",
+          "affine": {
+            "a": 9,
+            "b": 28,
+            "d": 32
+          }
+        },
+        {
+          "symbol": "T",
+          "word": "eeeo",
+          "affine": {
+            "a": 3,
+            "b": 8,
+            "d": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "alpha-beta-gamma",
+      "rules": [
+        [
+          "alpha",
+          [
+            "e",
+            "o",
+            "e",
+            "o",
+            "e"
+          ]
+        ],
+        [
+          "beta",
+          [
+            "e",
+            "o",
+            "e"
+          ]
+        ],
+        [
+          "gamma",
+          [
+            "alpha",
+            "o"
+          ]
+        ]
+      ],
+      "anchor": {
+        "path": "wls/collatz_log_stuff.wls",
+        "blob": "4a229b3e5d4e81c47ceff4e81d2f032d41a4030a",
+        "lines": "105–213"
+      },
+      "status": "explicit three-rule composition and historical slopes",
+      "expanded": [
+        {
+          "symbol": "alpha",
+          "word": "eoeoe",
+          "affine": {
+            "a": 9,
+            "b": 10,
+            "d": 8
+          }
+        },
+        {
+          "symbol": "beta",
+          "word": "eoe",
+          "affine": {
+            "a": 3,
+            "b": 2,
+            "d": 4
+          }
+        },
+        {
+          "symbol": "gamma",
+          "word": "eoeoeo",
+          "affine": {
+            "a": 27,
+            "b": 38,
+            "d": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "ab",
+      "rules": [
+        [
+          "A",
+          [
+            "e",
+            "o",
+            "e"
+          ]
+        ],
+        [
+          "B",
+          [
+            "A",
+            "o"
+          ]
+        ]
+      ],
+      "anchor": {
+        "path": "wls/more_collatz_and_analysis.wls",
+        "blob": "e0c02d6dfbd7935906b3f3111dd0a791952d6f97",
+        "lines": "30–98"
+      },
+      "status": "local symbol namespace, independent of fixed dictionaries",
+      "expanded": [
+        {
+          "symbol": "A",
+          "word": "eoe",
+          "affine": {
+            "a": 3,
+            "b": 2,
+            "d": 4
+          }
+        },
+        {
+          "symbol": "B",
+          "word": "eoeo",
+          "affine": {
+            "a": 9,
+            "b": 10,
+            "d": 4
+          }
+        }
+      ]
+    }
+  ],
+  "terminal_inclusive": true,
+  "historical_seed": "93571393692802302"
+}
