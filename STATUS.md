@@ -15,7 +15,7 @@ The public snapshot manifest inventories default branches only, not all historic
 
 ## Active work
 
-- [ ] C01: [authorized plan](campaigns/C01/PLAN.md). Next C01-01: map conventions, affine parity word and admissibility proof notes; then inverse/cycle and historical axioms audit, bounded cross-check and result memo.
+- [ ] C01: [authorized plan](campaigns/C01/PLAN.md). C01-01 complete: [map and parity-word deductive notes](campaigns/C01/01-map-and-words.md). Next C01-02: inverse/cycle and historical axioms audit, then bounded cross-check and result memo.
 - [ ] C02: [authorized plan](campaigns/C02/PLAN.md). Queued; implement reference and optimized exact trajectory tools after C01 conventions; test and record budget usage.
 
 No executable work yet; compute usage not started. No Lean toolchain or manuscript commissioned.
