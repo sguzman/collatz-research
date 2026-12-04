@@ -119,3 +119,7 @@ See [B0-12](../archive/B0-12-mathematica-small-files.md).
 ## B0-13 coverage note
 
 All seven large remaining MathematicaMathFun files were screened as serialized text; no confirmed direct Collatz match. Encoded payloads were not decoded. The pinned snapshot now has initial dispositions for all 133 paths, not exhaustive semantic review. See [B0-13](../archive/B0-13-mathematica-large-files.md).
+
+## B0-14 cross-source reconciliation
+
+H009–H012 recur in math-research README and articles notes/math.md; H009 additionally specifies bounded-linear-operator semigroups in articles notes/treatise.md L29. H013–H015 are distinct README statements. Portfolio interpretations are secondary and do not establish primary definitions or new discoveries. See [B0-14](../archive/B0-14-article-portfolio.md).
