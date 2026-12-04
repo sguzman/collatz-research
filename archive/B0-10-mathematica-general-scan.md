@@ -1,0 +1,32 @@
+# B0-10 — MathematicaMathFun: general mathematics scan
+
+Date: 2026-12-03 (local). Source revision f8cd2d6bd96ec6e356c4067e959504919bccf427. Sixteen previously non-priority scripts screened using explicit Collatz identifiers, parity branches and auxiliary terms; selected excerpts examined. No code executed. Negative scans are provisional, not definitive exclusions.
+
+| Source | Blob SHA | Disposition | Anchors | Findings |
+|---|---|---|---|---|
+| [alge-bruh.wls](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/alge-bruh.wls) | `c323681e334b00adceb4daf26926c21f65719c09` | no direct match | 113 | Generic polar coordinates; 3x² not Collatz. |
+| [algebra_as_straight_edge_and_compass.wls](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/algebra_as_straight_edge_and_compass.wls) | `481ce7779b7e7f2a0a290dff6a484a601b9e951e` | no direct match | keyword scan | Gravitational equation and geometric algebra. |
+| [appy-thing.wls](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/appy-thing.wls) | `da978c3205c0c26e6bab6ea625b5050a02c1e19d` | no direct match | 33–41,211 | Abstract categories, iteration of 2x+1 and function parity, no explicit link. |
+| [back_to_geo.wls](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/back_to_geo.wls) | `4eb17b9ec028c1e543654cdb38ca24e59a135107` | no direct match | 73,471–523 | Curvature and unrelated rational/sine iterates. |
+| [beautiful-data.wls](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/beautiful-data.wls) | `c1b0c82ab24c0134de24e1f642ab703c11ec2d2f` | no direct match | keyword scan | Population/data queries. |
+| [bottom-text.wls](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/bottom-text.wls) | `24f2012ac7190e2a019d85a8bd13ca38602dbb08` | no direct match | 136 | Generic expressions and polar coordinates. |
+| [compile-stuff.wls](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/compile-stuff.wls) | `13f4888411260e358cd3f01492e30230355fb4ae` | no direct match | keyword scan | Generic compilation examples. |
+| [contours-of-life.wls](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/contours-of-life.wls) | `679b93e1a5675bee5d83c0ebc79fa2ed34a56c0c` | no direct match | keyword scan | Arc lengths and contours. |
+| [grim.wls](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/grim.wls) | `65d5688f23ff9742eb50ab1dc4ab9cfb0a43c5cb` | confirmed | 57–117 | Correct analytic interpolation and Fourier transform of full map and odd branch. H002/H009; transforms may need distributional interpretation. |
+| [i_fought_the_math_and_the_math_won.wls](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/i_fought_the_math_and_the_math_won.wls) | `e1b9927b06e1185a47e08f46d369a22bac122a25` | no direct match | keyword scan | Generic affine transformations. |
+| [idk_what_im_doing.wls](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/idk_what_im_doing.wls) | `59c75ed2f6c5783451a308679a905592f85e1526` | no direct match | keyword scan | Generic inverse functions. |
+| [irrational_nums.wls](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/irrational_nums.wls) | `ccd091d4b31c59b18d52b35be1859fd0c6faf1d3` | confirmed | 7–107 | Absorbing Collatz parity word, ordered substitutions (eo or eoe→A, Ae/eA→B, then extensions by e), tally comparisons and log(3)/log(4). H005/H019; dictionary variants and historical results unverified. |
+| [jordan-decomp.wls](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/jordan-decomp.wls) | `2710290f5dd8ee41c0567890da97331733272b69` | no direct match | keyword scan | Generic powers and derivatives. |
+| [just-some-fun.wls](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/just-some-fun.wls) | `00237539208293b75cee55533ecf91cbebacfdaa` | no direct match | keyword scan | GDP/data analysis. |
+| [mathy-stuff.wls](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/mathy-stuff.wls) | `530cf7a4578108587142a9a18d1902c12bf82a12` | confirmed related variant | 61–82,111–182,212–276,398 | Several Collatz-like selectors, including division by x instead of 2 and reversed parity weights; symbolic iteration and range questions. H001/H002. These variants are not automatically equivalent to standard Collatz. |
+| [oh-well.wls](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/oh-well.wls) | `a34cc71a136d8ef993abd8574133aab057b7863f` | no direct match | keyword scan | Generic polar and complex representations. |
+
+## Recovered distinctions
+
+- **Grammar extension along even runs:** irrational_nums.wls records alternative initial substitutions eo and eoe, then extends earlier composite tokens by e. It also evaluates log(3)/log(4), which is associated with branch growth comparisons, but no explicit asymptotic theorem is recovered. Do not equate A/B labels across the alternatives; reconstruct the selected Out-state sequence.
+- **Analytic selector variants:** mathy-stuff.wls lines 61–82 includes a denominator x and reversed assignment of the standard cosine and (-1)^x selectors. Division by x is not a binary parity indicator; reversed assignment is not standard Collatz. This is provenance of exploratory variants, not a valid extension. Generic fixed-point expressions nearby do not establish convergence.
+- **Fourier analysis:** grim.wls independently confirms direct Fourier-transform experiments on the correct analytic map. It is additional evidence for H009, not a distinct proof or newly verified result.
+
+## Coverage
+
+MathematicaMathFun: 89/133 paths triaged. Non-priority 64/108 cumulatively (12 confirmed/related, 3 adjacent/parked, 49 no-direct-match). This batch: three positive sources and thirteen provisional negative scans. Remaining 44 paths. Next: remaining manageable scripts and root-level duplicates, followed by bounded large-file triage. No original campaign activated.

@@ -93,3 +93,11 @@ See [B0-08](../archive/B0-08-mathematica-iteration-scan.md).
 - H001/H002: spectral_theory.wls lines 325–424 records the reversed and correct cosine selectors and the absorbing-at-1 piecewise comparison. Distinguish map conventions; no demonstrated spectral theorem. Generic selector-only Fourier work in complex_nums.wls remains adjacent/parked.
 
 See [B0-09](../archive/B0-09-mathematica-analysis-scan.md).
+
+## B0-10 refinements
+
+- H005/H019: irrational_nums.wls records alternative grammar seeds and successive extension by even symbols; log(3)/log(4) examined. No verified limiting claim.
+- H002: mathy-stuff.wls preserves additional invalid/reversed selector variants; distinguish from correct interpolation.
+- H009: grim.wls independently confirms Fourier transform of the analytic map; no proof recovered.
+
+See [B0-10](../archive/B0-10-mathematica-general-scan.md).
