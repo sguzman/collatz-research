@@ -22,4 +22,4 @@ C01 audit executed twice in V8 (first wall time 336 ms; second 345 ms); exact CP
 
 ## Active campaign C03
 
-- [ ] C03: [authorized plan](campaigns/C03/PLAN.md). C03-01 complete: [historical dictionary reconstruction](campaigns/C03/01-dictionaries.md) and [registry](campaigns/C03/dictionaries.json). C03-02 initial engine and unit tests implemented; [accounting contract](campaigns/C03/02-engine.md). Next verify CI and implement bounded corpus harness. No corpus experiments yet. C02 experiment disabled in CI; no additional C02 runs authorized.
+- [ ] C03: [authorized plan](campaigns/C03/PLAN.md). C03-01 complete: [historical dictionary reconstruction](campaigns/C03/01-dictionaries.md) and [registry](campaigns/C03/dictionaries.json). C03-02 grammar engine unit tests passed native and Nix CI (47258097762). Historical corpus harness implemented, [protocol](campaigns/C03/03A-protocol.md); build verification and separately gated experiment pending. No corpus experiments yet. C02 experiment disabled in CI; no additional C02 runs authorized.
