@@ -30,6 +30,6 @@ C01 audit executed twice in V8 (first wall time 336 ms; second 345 ms); exact CP
 
 ## Active campaign C05
 
-- [ ] C05: [authorized plan](campaigns/C05/PLAN.md). Original budget authorized 2026-12-04 local. Initial eight-source [map catalog](campaigns/C05/01-map-catalog.md) recovered; correct/reversed/step/piecewise variants separated and preliminary multipliers derived. Next C05-01: finish bounded map audit and finite checks, then C05-02 quantitative local attraction and bridge. C06 proposed only. No numerical experiment yet.
+- [ ] C05: [authorized plan](campaigns/C05/PLAN.md). Original budget authorized 2026-12-04 local. C05-01 complete: [map catalog](campaigns/C05/01-map-catalog.md) and exact finite audit (1536 agreement and 1536 convention checks). C05-02 complete: [local dynamics and bridge](campaigns/C05/02-local-dynamics.md), explicit attracting complex disks, infinite positive noninteger fixed-point obstruction, alternative interpolation with repelling integer cycle, exact basin inclusion equivalence. Next C05-03: predeclare and implement bounded complex diagnostic. C06 proposed only. No numerical experiment yet.
 
-High recommended for conceptual design; Medium for routine implementation.
+High conceptual work complete; Medium recommended for bounded numerical implementation. Escalate if unexpected proof issues.

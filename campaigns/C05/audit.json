@@ -1,0 +1,43 @@
+{
+  "starts": 256,
+  "depth": 3,
+  "exact_agreement_comparisons": 1536,
+  "absorbing_convention_checks": 1536,
+  "counterexamples": [
+    {
+      "name": "R",
+      "input": "2",
+      "numerator": "28",
+      "denominator": "4",
+      "expected": "1"
+    },
+    {
+      "name": "Q",
+      "input": "1",
+      "numerator": "2",
+      "denominator": "4",
+      "expected": "4"
+    },
+    {
+      "name": "divide_x",
+      "input": "4",
+      "numerator": "60",
+      "denominator": "8",
+      "expected": "2"
+    },
+    {
+      "name": "time_index_at_0",
+      "input": "3",
+      "numerator": "6",
+      "denominator": "4",
+      "expected": "10"
+    },
+    {
+      "name": "malformed_state_selector",
+      "input": "2",
+      "numerator": "-10",
+      "denominator": "2",
+      "expected": "1"
+    }
+  ]
+}
