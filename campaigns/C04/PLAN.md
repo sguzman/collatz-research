@@ -5,7 +5,7 @@ Status: ACTIVE. Owner explicitly authorized original initial budget, 2026-12-04 
 Limits: positive starts 1..100000, at most 10 million aggregate executed transitions including any surrogate draws/steps and repeated trajectories, 60 CPU-minutes, 1 GiB RAM, 100 MiB output. CPU only. Historical seeds outside allowed range recorded but not executed absent additional approval. No open-ended tuning.
 
 - [x] C04-01: recover source metric definitions and map conventions, pin source anchors, resolve or document ambiguous displacement, entropy, wavelet and Markov definitions.
-- [ ] C04-02: derive exact dyadic bucket/phase checks, define precision-safe numerical metrics, new explicit parity/valuation surrogates, fixed train/test design with shared-tail and censoring diagnostics.
+- [x] C04-02: derive exact dyadic bucket/phase checks, define precision-safe numerical metrics, new explicit parity/valuation surrogates, fixed train/test design with shared-tail and censoring diagnostics.
 - [ ] C04-03: implement bounded Rust runner with explicit transition ledger and tests, pinned Nix, gate expensive execution to one authorized run; inspect evidence and persist results.
 - [ ] C04-04: interpret statistical and arithmetic findings, sensitivity and negative results, candidate inequalities and closure.
 
