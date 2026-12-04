@@ -1,0 +1,30 @@
+name: C04 bounded experiment (one shot)
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/c04-experiment-once.yml'
+permissions:
+  contents: read
+jobs:
+  experiment:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: cachix/install-nix-action@v31
+      - name: Compile verified pinned runner
+        run: |
+          nix develop --no-write-lock-file --command rustc --version
+          nix develop --no-write-lock-file --command rustc --edition=2021 --crate-name collatz_substrate --crate-type rlib src/lib.rs -O -o /tmp/libcollatz_substrate.rlib
+          nix develop --no-write-lock-file --command rustc --edition=2021 -O campaigns/C04/main.rs --extern collatz_substrate=/tmp/libcollatz_substrate.rlib -o /tmp/c04-run
+      - name: Run bounded experiment
+        shell: bash
+        run: |
+          set -euo pipefail
+          ulimit -v 1048576
+          ulimit -t 3300
+          # Linux bash file-size units: 1024 bytes.
+          ulimit -f 102400
+          /usr/bin/time -v /tmp/c04-run
