@@ -87,3 +87,9 @@ See [B0-07](../archive/B0-07-mathematica-hidden-sources.md).
 - H002/H001: complex_iterated.wls explicitly rewrites the reversed-parity cosine blend in complex exponentials and attempts symbolic composition. This is a related historical variant, not a correct integer Collatz extension. Fifteen other iteration/complex scripts yielded no direct match in provisional scans and were not imported.
 
 See [B0-08](../archive/B0-08-mathematica-iteration-scan.md).
+
+## B0-09 refinement
+
+- H001/H002: spectral_theory.wls lines 325–424 records the reversed and correct cosine selectors and the absorbing-at-1 piecewise comparison. Distinguish map conventions; no demonstrated spectral theorem. Generic selector-only Fourier work in complex_nums.wls remains adjacent/parked.
+
+See [B0-09](../archive/B0-09-mathematica-analysis-scan.md).
