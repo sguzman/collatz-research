@@ -1,3 +1,3 @@
 # Campaigns
 
-No active original research campaign. Historical intake B0 is authorized. Candidate campaigns are derived from the approach registry after primary-source review and activated only by the owner. Each campaign gets a plan, evidence log, result and stop criterion.
+Historical bootstrap B0 is complete. No active original research campaign. See [candidate campaign portfolio](PROPOSALS.md) for six proposed campaigns, dependencies, limits and acceptance criteria. Owner selection is required before activation; each campaign gets an authorized plan, evidence log, result and stop criterion.
