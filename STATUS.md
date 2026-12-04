@@ -26,6 +26,6 @@ C01 audit executed twice in V8 (first wall time 336 ms; second 345 ms); exact CP
 
 ## Active campaign C04
 
-- [ ] C04: [authorized plan](campaigns/C04/PLAN.md). Owner explicitly authorized original proposed budget on 2026-12-04 local. Next C04-01: reconstruct historical metrics and unresolved definitions from pinned sources. C05–C06 proposed only. No computation yet.
+- [ ] C04: [authorized plan](campaigns/C04/PLAN.md). Owner explicitly authorized original proposed budget on 2026-12-04 local. C04-01 complete: [historical metric reconstruction](campaigns/C04/01-metrics.md), eight primary sources reopened. Next C04-02: predeclare precision-safe metrics, stochastic models, held-out evaluation and budget accounting. C05–C06 proposed only. No new computational runs yet.
 
-Medium reasoning preferred for routine implementation; recommend High for major architecture, proof or difficult conceptual review when warranted.
+Medium reasoning preferred for routine implementation; High recommended for the next C04-02 statistical design review, then return to Medium.
