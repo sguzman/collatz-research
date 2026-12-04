@@ -24,6 +24,8 @@ C01 audit executed twice in V8 (first wall time 336 ms; second 345 ms); exact CP
 
 - [x] C03: [final result](campaigns/C03/RESULT.md). Historical suffix reconstruction falsified by six exceptions; A/B held-out savings; empty learned dictionary explained by first-rule barrier. Conservative ledger 4949997/5000000. No further C03 runs authorized.
 
-## Authorization gate
+## Active campaign C04
 
-Recommend C04, original proposal budget. C04–C06 require explicit owner selection. Medium reasoning preferred for routine implementation; recommend High for major architecture, proof or difficult conceptual review when warranted.
+- [ ] C04: [authorized plan](campaigns/C04/PLAN.md). Owner explicitly authorized original proposed budget on 2026-12-04 local. Next C04-01: reconstruct historical metrics and unresolved definitions from pinned sources. C05–C06 proposed only. No computation yet.
+
+Medium reasoning preferred for routine implementation; recommend High for major architecture, proof or difficult conceptual review when warranted.
