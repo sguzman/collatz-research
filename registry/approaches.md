@@ -115,3 +115,7 @@ See [B0-11](../archive/B0-11-mathematica-step-selector.md).
 - H006/H016: just_some_fun.wls contains grouped starting-parity stopping experiments and SequenceSplit; reconstruct semantics before interpretation.
 
 See [B0-12](../archive/B0-12-mathematica-small-files.md).
+
+## B0-13 coverage note
+
+All seven large remaining MathematicaMathFun files were screened as serialized text; no confirmed direct Collatz match. Encoded payloads were not decoded. The pinned snapshot now has initial dispositions for all 133 paths, not exhaustive semantic review. See [B0-13](../archive/B0-13-mathematica-large-files.md).
