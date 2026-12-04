@@ -64,8 +64,8 @@ impl Windows{
 pub struct Words{pub bigram:[Bigram;2],pub windows:[[Windows;5];2]}
 impl Words{
     pub fn add(&mut self,p:&Path,index:usize){
-        // Historical convention appends terminal marker only if reached.
-        // For incomplete paths, observed-state convention is a prefix, not historical completion.
+        // Observed-state convention includes the final observed state.
+        // For incomplete paths, it is a prefix, not historical completion.
         for convention in 0..2{
             let w=p.word(convention==1);
             self.bigram[convention].add(&w);
