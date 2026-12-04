@@ -25,6 +25,6 @@ jobs:
       - uses: cachix/install-nix-action@v31
       - name: Nix development shell verification
         run: |
-          nix flake lock
-          cat flake.lock
+          nix flake metadata --no-write-lock-file
+          cat Cargo.lock
           nix develop --no-write-lock-file --command cargo test --offline

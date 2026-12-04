@@ -16,6 +16,6 @@ The public snapshot manifest inventories default branches only, not all historic
 ## Active work
 
 - [x] C01: [result memo](campaigns/C01/RESULT.md), [plan](campaigns/C01/PLAN.md). Deductive notes and finite audit complete; exact CPU/RSS unmetered; no global theorem claimed.
-- [ ] C02: [authorized plan](campaigns/C02/PLAN.md). Active. C02-01 design documented in [implementation contract](campaigns/C02/01-contract.md); local Rust/Cargo/Nix absent, build and lock verification pending. C02-02 initial Rust library and unit tests committed; GitHub Actions Rust/Nix workflow added. Next: inspect exact commit CI results, fix failures, persist real generated locks, then bounded comparison.
+- [ ] C02: [authorized plan](campaigns/C02/PLAN.md). Active. C02-01 design documented in [implementation contract](campaigns/C02/01-contract.md); local Rust/Cargo/Nix absent, build and lock verification pending. C02-02 initial Rust library and unit tests committed; GitHub Actions Rust/Nix workflow added. Native and Nix unit tests passed on run 47253049210. Persisted CI-generated flake.lock; Cargo.lock generation and locked rerun pending. Next: bounded comparison runner and resource accounting.
 
-C01 audit executed twice in V8 (first wall time 336 ms; second 345 ms); exact CPU/RSS metering unavailable. C02 library implemented; CI verification and bounded comparison pending. No Lean toolchain or manuscript commissioned.
+C01 audit executed twice in V8 (first wall time 336 ms; second 345 ms); exact CPU/RSS metering unavailable. C02 library implemented; Initial CI passed; locked rerun and bounded comparison pending. No Lean toolchain or manuscript commissioned.
