@@ -1,6 +1,6 @@
 # Project state — 2026-12-03
 
-Phase B0 COMPLETE. Owner explicitly authorized C01 and C02 with proposed initial budgets on 2026-12-03 local time. C01 and C02 complete at bounded scope. Awaiting owner selection for C03–C06; none authorized.
+Phase B0 COMPLETE. Owner explicitly authorized C01 and C02 with proposed initial budgets on 2026-12-03 local time. C01 and C02 complete at bounded scope. Owner explicitly authorized C03 with proposed initial budget on 2026-12-03 local. C03 active; C04–C06 remain proposed only.
 
 - [x] Identify public source repositories, inspect default-branch trees and pin snapshots.
 - [x] Inspect dedicated Collatz README (prior conversation), historical idea lists in math-research and articles, and portfolio summaries.
@@ -20,6 +20,6 @@ The public snapshot manifest inventories default branches only, not all historic
 
 C01 audit executed twice in V8 (first wall time 336 ms; second 345 ms); exact CPU/RSS metering unavailable. C02 complete; native and pinned Nix CI passed, including locked Cargo and bounded comparison. Exact cumulative setup/test CPU/RSS not metered. No Lean toolchain or manuscript commissioned.
 
-## Next authorization gate
+## Active campaign C03
 
-C01+C02 accepted at bounded scope. Recommend C03 (grammar compression with exact arithmetic semantics), original proposed budget in campaigns/PROPOSALS.md. C03–C06 require explicit owner selection. No additional runs, papers or Lean work authorized.
+- [ ] C03: [authorized plan](campaigns/C03/PLAN.md). Next C03-01: reopen pinned grammar sources and reconstruct exact dictionaries and suffix-test provenance. No experiments yet. C02 experiment disabled in CI; no additional C02 runs authorized.
