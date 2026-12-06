@@ -123,3 +123,34 @@ All seven large remaining MathematicaMathFun files were screened as serialized t
 ## B0-14 cross-source reconciliation
 
 H009–H012 recur in math-research README and articles notes/math.md; H009 additionally specifies bounded-linear-operator semigroups in articles notes/treatise.md L29. H013–H015 are distinct README statements. Portfolio interpretations are secondary and do not establish primary definitions or new discoveries. See [B0-14](../archive/B0-14-article-portfolio.md).
+
+## New owner-proposed approaches (not historical intake)
+
+### N001 — Iterated Taylor coefficients and continuous iteration
+
+**Status: PARKED / unapproved for execution.** Recorded 2026-12-06 at the owner's request. Origin: owner proposed transferring their research on coefficients of iterated functions to Collatz, including treating the coefficients as proxies for dynamics and integrating in the iteration variable; the mathematical formulation below is assistant-assisted. Source: owner discussion of 2026-12-06; no immutable historical source or priority claim asserted. Related historical IDs: H001, H002, H009, H014. Related completed campaigns: [C05](../campaigns/C05/RESULT.md), [C06](../campaigns/C06/RESULT.md). Related parked proposal: [C14](../campaigns/phase-2/C14/PLAN.md). This entry does not alter any campaign scope or budget.
+
+**Question.** Can the exact coefficient evolution of an analytic integer-interpolating Collatz map yield useful global arithmetic bounds, perhaps via fractional iteration, integration in iteration time, or joint degree/time asymptotics?
+
+Use the same uncompressed entire map as C05:
+`F(z)=z/2+(5z/2+1)sin²(πz/2)`.
+It satisfies F(0)=0 and agrees with the standard integer map. Define
+`F^{∘n}(z)=Σ_{k≥1} a_k(n) z^k`, with n=0 denoting the identity.
+The upper triangular iteration matrix is `M_{ij}=[z^j] F(z)^i` for i,j≥1. For integer n≥0, `a_k(n)=(M^n)_{1k}`; the leading k-by-k block suffices exactly because F has zero constant term.
+
+Preliminary derivations (not independently formalized or numerically tested in this intake): F'(0)=1/2, [z²]F=π²/4, hence
+- a₁(n)=2^(-n).
+- a₂(n)=π²·2^(-n)·(1−2^(-n)).
+- For every fixed k, the finite triangular block has distinct diagonal entries 2^(-j), 1≤j≤k, so a_k(n)=Σ_{j=1}^k c_{kj}·2^(-jn) with constants independent of n.
+
+**Central obstruction / negative control.** Every fixed-degree coefficient tends to zero, but F^{∘n}(1) cycles 1→4→2→1. Thus coefficientwise convergence does not establish pointwise convergence at positive integers, and interchanging the n-limit and infinite Taylor sum is invalid without a suitable bound. Entire convergence for each fixed integer n does not provide uniform convergence as n grows. C05 also shows that analytic extensions are nonunique and attraction of integer cycles does not exclude hypothetical countercycles. The conjecture concerns finite first hit of 1, not convergence to the artificial fixed point zero.
+
+**Deferred research tasks (not authorized):**
+1. Audit prior art on iteration matrices, Carleman linearization, Bell-polynomial composition, Schröder/Koenigs linearization, iterative logarithms and existing analytic Collatz research. Separate known identities from candidate new results.
+2. Derive exact symbolic coefficient recurrences and closed forms in n; cross-check against direct formal composition, including n=0,1 and simple elementary-function controls.
+3. Study joint k,n growth, cancellation and certified Taylor truncation error at integer inputs, including the fundamental cycle as a mandatory negative control.
+4. Explore finite-block real powers M^t, the formal generator log M, and differentiation/integration or Laplace/Z transforms in iteration time. Distinguish compatible formal blocks, locally convergent analytic iteration, and globally defined dynamics; do not assume an actual global flow exists. A nontrivial periodic orbit obstructs a global real autonomous one-dimensional flow embedding.
+5. Investigate alternative interpolations or cycle-centered third iterates, and identify which conclusions are intrinsic to integer dynamics rather than artifacts of the chosen extension.
+6. Seek an independently provable lattice-facing bridge: e.g. coefficient bounds yielding certified entry into the known cycle basin, finite descent, or a rigorous obstruction. Do not infer termination merely from fixed-degree decay, matrix eigenvalues, fractional iteration, or finite numerical agreement.
+
+**Future acceptance:** a separately approved bounded investigation should produce an audited coefficient identity and a meaningful certified estimate or explicit no-go result, with the remaining global gap stated. No new experiments, code, manuscript, literature priority audit or campaign execution authorized by this record. No proof of Collatz is claimed.
