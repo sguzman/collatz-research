@@ -44,3 +44,7 @@ B0 and C01–C06 complete at authorized bounded scopes. No unfinished authorized
 
 - [x] Owner authorized drafting a second-generation roadmap on 2026-12-04 local. [Roadmap](campaigns/phase-2/README.md), [execution guidelines](campaigns/phase-2/GUIDELINES.md), and nine individual C07–C15 proposals complete.
 - All C07–C15 are PROPOSED / PARKED. No execution, experiments, proof formalization, toolchain installation or manuscript drafting authorized. No unfinished authorized work remains; stop until explicit campaign selection.
+
+## Deferred owner-proposed approach — 2026-12-06
+
+- [N001 — Iterated Taylor coefficients and continuous iteration](registry/approaches.md#n001--iterated-taylor-coefficients-and-continuous-iteration) recorded for future investigation. PARKED; no campaign, budget, experiment or automatic continuation authorized. Existing campaign closures and parked proposals are unchanged.
