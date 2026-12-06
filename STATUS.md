@@ -48,3 +48,7 @@ B0 and C01–C06 complete at authorized bounded scopes. No unfinished authorized
 ## Deferred owner-proposed approach — 2026-12-06
 
 - [N001 — Iterated Taylor coefficients and continuous iteration](registry/approaches.md#n001--iterated-taylor-coefficients-and-continuous-iteration) recorded for future investigation. PARKED; no campaign, budget, experiment or automatic continuation authorized. Existing campaign closures and parked proposals are unchanged.
+
+## Residual generating function intake — 2026-12-06
+
+- N002 recorded and linked to [C11 residual-first proposal](campaigns/phase-2/C11/RESIDUAL-PROPOSAL.md). Collatz-specific research is canonical in this repository, general methodology in [ZET-0100](https://github.com/sguzman/zetesis/blob/main/problems/ZET-0100/PROBLEM.md). C06 already contains weighted survival equivalences; do not duplicate its completed work. All campaigns remain parked or completed. Next suggested owner decision: approve C11 residual-first scope and bounded ceiling; no execution yet.

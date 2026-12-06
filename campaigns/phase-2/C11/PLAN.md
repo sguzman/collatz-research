@@ -30,3 +30,7 @@ Stop after the specified three s values, one diagnostic or analytic acceptance. 
 ## Evidence and handoff
 
 Use [phase-2 guidelines](../GUIDELINES.md) and the [base research protocol](../../../docs/RESEARCH.md). At activation record the exact source/result commits, chosen scope, budget, literature gate and initial task in STATUS and this plan. Maintain evidence ledger, proof notes, code and run manifest only as applicable; write RESULT.md with supported/falsified/inconclusive/blocked status and remaining obligations. No automatic follow-on work. High reasoning for conceptual design and proofs; Medium for routine implementation and verification.
+
+## Proposed residual-first variant — 2026-12-06
+
+See [RESIDUAL-PROPOSAL.md](RESIDUAL-PROPOSAL.md) for N002, start-index generating functions and a focused proposed scope under the existing C11 ceiling. This is not an activation or scope expansion of any completed campaign. Explicit named approval required; original plan preserved.

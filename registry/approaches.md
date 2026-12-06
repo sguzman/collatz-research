@@ -154,3 +154,7 @@ Preliminary derivations (not independently formalized or numerically tested in t
 6. Seek an independently provable lattice-facing bridge: e.g. coefficient bounds yielding certified entry into the known cycle basin, finite descent, or a rigorous obstruction. Do not infer termination merely from fixed-degree decay, matrix eigenvalues, fractional iteration, or finite numerical agreement.
 
 **Future acceptance:** a separately approved bounded investigation should produce an audited coefficient identity and a meaningful certified estimate or explicit no-go result, with the remaining global gap stated. No new experiments, code, manuscript, literature priority audit or campaign execution authorized by this record. No proof of Collatz is claimed.
+
+### N002 — Start-index survival residual generating function
+
+**PARKED / planning only**, 2026-12-06. Owner proposed encoding the truth or falsity of Collatz as a persistent mathematical residue using logical masks and coefficient functions. Assistant-assisted formulation and proposed scope: [C11 residual-first proposal](../campaigns/phase-2/C11/RESIDUAL-PROPOSAL.md). G_t(z)=sum_{n>=1} 1_{tau(n)>t} z^n, |z|<1. Positive full-support weighted survival already appears in completed C06; start-index generating function preserves individual unresolved indices. No new proof, experiment, novelty or campaign activation. General methodology [ZET-0100](https://github.com/sguzman/zetesis/blob/main/problems/ZET-0100/PROBLEM.md). Related H009/H010/H014, C01/C06, C11; N001 distinct.
