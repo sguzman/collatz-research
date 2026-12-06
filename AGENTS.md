@@ -6,3 +6,6 @@ Use small resumable batches. Keep source repositories read-only. Preserve commit
 
 ## Scope clarification — 2026-12-03
 This repository concerns Collatz only. Exclude unrelated mathematics, programming experiments and general notes unless the source establishes a concrete Collatz connection. The broad inventory is a discovery aid, not authorization to import its contents. Mark duplicates, exclusions, and ambiguous relevance explicitly.
+
+## Current override — 2026-12-06
+Owner activated C11 residual-first analytical scope only. Historical no-active-work statements above predate this activation. Read campaigns/phase-2/C11/ACTIVATION.md and 01-architecture.md; resume next ready R02 after owner switches to Medium and continues. All other campaigns remain parked; no optional numeric run without explicit budget approval. Stop at R05 or earlier acceptance. No old reruns or manuscript/publication.

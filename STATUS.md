@@ -52,3 +52,7 @@ B0 and C01–C06 complete at authorized bounded scopes. No unfinished authorized
 ## Residual generating function intake — 2026-12-06
 
 - N002 recorded and linked to [C11 residual-first proposal](campaigns/phase-2/C11/RESIDUAL-PROPOSAL.md). Collatz-specific research is canonical in this repository, general methodology in [ZET-0100](https://github.com/sguzman/zetesis/blob/main/problems/ZET-0100/PROBLEM.md). C06 already contains weighted survival equivalences; do not duplicate its completed work. All campaigns remain parked or completed. Next suggested owner decision: approve C11 residual-first scope and bounded ceiling; no execution yet.
+
+## C11 residual-first activated — 2026-12-06
+
+Owner selected C11, on High. [Activation and queue](campaigns/phase-2/C11/ACTIVATION.md), [architecture](campaigns/phase-2/C11/01-architecture.md). R01 complete; R02 ready upon Medium continuation. Analytic-only bounded scope; optional numerical ceilings not explicitly approved, no experiments or toolchain authorized. Original C11 Dirichlet variant and all other phase-2 proposals remain deferred. No duplicate work in Zetesis. Prior B0/C01–C06 closure intact. No new checked proof or novelty claim. Next: audit recurrence, controls and literature.

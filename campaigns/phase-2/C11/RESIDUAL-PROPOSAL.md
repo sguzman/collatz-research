@@ -17,3 +17,6 @@ Use standard uncompressed T and first hitting time tau of 1, including tau(1)=0.
 5. Conclude with audited identities and one useful independently justified estimate or documented obstruction/failure; no proof claim from reformulation or finite data, no automatic follow-on. Record evidence and remaining arithmetic gap.
 
 Activation proposal: C11 residual-first scope, High for conceptual design and literature audit, Medium for bounded implementation after explicit owner approval. C07–C10 and C12–C15 remain parked, and N001 remains a separate parked Taylor-coefficient approach. Existing C11 Dirichlet-series questions are preserved; do not silently broaden the residual-first run to all proposals.
+
+## Current disposition — 2026-12-06
+Owner selected this scope. Superseded for execution status by [ACTIVATION.md](ACTIVATION.md); analytical-only, proposed numerical ceilings not yet approved. R01 architecture complete.

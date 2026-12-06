@@ -47,3 +47,6 @@ Prepared 2026-12-04 at owner request. **Planning complete; every new campaign pa
 ## Scope and activation
 
 All proposed budgets are per campaign, not approved resources or cumulative obligations. Start any one only after explicit owner selection; for example: "Authorize C08 with its proposed initial budget." Approve C07 toolchain downloads separately if needed. C15 is candidate planning only unless drafting separately approved. The [execution guidelines](GUIDELINES.md) contain common reproducibility, stopping, literature and CI rules. Each plan includes exact deliverables, acceptance, caps and negative-result closure. No new code, experiment, proof campaign, installation, manuscript, or external communication has been performed in preparing these proposals. No new theorem or literature priority claim is made. No automatic execution of any campaign.
+
+## Current activation — 2026-12-06
+C11 residual-first analytical scope activated by owner; [activation queue](C11/ACTIVATION.md). Original plan remains deferred outside this focused scope. All other proposals parked. Historical planning-only statements above describe pre-activation state.

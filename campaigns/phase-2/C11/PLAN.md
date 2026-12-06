@@ -34,3 +34,6 @@ Use [phase-2 guidelines](../GUIDELINES.md) and the [base research protocol](../.
 ## Proposed residual-first variant — 2026-12-06
 
 See [RESIDUAL-PROPOSAL.md](RESIDUAL-PROPOSAL.md) for N002, start-index generating functions and a focused proposed scope under the existing C11 ceiling. This is not an activation or scope expansion of any completed campaign. Explicit named approval required; original plan preserved.
+
+## Current status — 2026-12-06
+Owner activated residual-first analytical scope only. [ACTIVATION.md](ACTIVATION.md) controls the current queue and resource constraints; original Dirichlet-series checkpoints above remain deferred. No optional numerical run authorized yet.
