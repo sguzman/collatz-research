@@ -19,7 +19,7 @@ Define E_j(z)=sum_{tau(n)=j}z^n. E_0=z, E_1=z²; for j>=1, E_(j+1)=L E_j. Thus H
 | 6 | 10,64 | z^10+z^64 |
 | 7 | 3,20,21,128 | z³+z^20+z^21+z^128 |
 | 8 | 6,40,42,256 | z^6+z^40+z^42+z^256 |
-| 9 | 12,13,80,84,512 | z^12+z^13+z^80+z^84+z^512 |
+| 9 | 12,13,80,84,85,512 | z^12+z^13+z^80+z^84+z^85+z^512 |
 
 Check first odd predecessor: 16→5 backward, 5→10 forward-backward predecessor, 10→3 and 64→21 backward. The odd predecessor of 4 would be 1 and is suppressed; the odd predecessor of 40 is 13. Forward examples: 5→16→8→4→2→1 (5 steps), 3→10→5→16→8→4→2→1 (7 steps), 13→40→20→10→5→16→8→4→2→1 (9 steps). Exact hand checks, not a computational census. Disjoint supports follow from first-hit time, so all polynomial coefficients are 0/1. H_t has degree 2^t. These facts establish R01's recurrence and complementary polynomial claims.
 
@@ -33,3 +33,5 @@ Neklyudov, arXiv:2106.11859, https://arxiv.org/abs/2106.11859, abstract accessed
 
 ## Exit
 R02 complete within analytical scope: exact recurrence checked by independent coefficient/predecessor derivation and ten hand layers, bivariate identity and source overlap documented. R03 next: finite closure and geometric norm obstruction. No numerical run or toolchain authorized.
+
+Correction during R03: the j=9 row originally omitted the odd predecessor 85 of 256 (3·85+1=256, tau(256)=8). Corrected above; recurrence and other rows unchanged. Original R02 commit remains historical evidence.
