@@ -60,3 +60,5 @@ Owner selected C11, on High. [Activation and queue](campaigns/phase-2/C11/ACTIVA
 2026-12-06 — C11 R02 complete: exact killed recurrence, first-hit polynomial layers j=0..9, bivariate boundary relation and reduced/uncompressed literature comparison archived. R03 ready. No numeric experiment or machine proof; primary full text inaccessible. See campaigns/phase-2/C11/02-recurrence-audit.md.
 
 2026-12-06 — C11 R03 complete: exact finite-dimensional linear realization, fixed residue-mass closure and geometric norm contraction obstructions; sufficient one-step residue refinement. Corrected R02 E_9 omission of z^85. R04 ready. No experiment, Lean verification or novelty claim. See campaigns/phase-2/C11/03-closure-obstructions.md.
+
+2026-12-06 — C11 R04 complete: weight-dependent rate equivalences, exact polynomial-weight norm, monotone-weight obstruction, dyadic decomposition and minimum-failure congruence archived. No noncircular vanishing upper bound. R05 final synthesis ready; no numeric run or Lean proof. See campaigns/phase-2/C11/04-survival-bounds.md.
