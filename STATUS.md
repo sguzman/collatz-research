@@ -62,3 +62,7 @@ Owner selected C11, on High. [Activation and queue](campaigns/phase-2/C11/ACTIVA
 2026-12-06 — C11 R03 complete: exact finite-dimensional linear realization, fixed residue-mass closure and geometric norm contraction obstructions; sufficient one-step residue refinement. Corrected R02 E_9 omission of z^85. R04 ready. No experiment, Lean verification or novelty claim. See campaigns/phase-2/C11/03-closure-obstructions.md.
 
 2026-12-06 — C11 R04 complete: weight-dependent rate equivalences, exact polynomial-weight norm, monotone-weight obstruction, dyadic decomposition and minimum-failure congruence archived. No noncircular vanishing upper bound. R05 final synthesis ready; no numeric run or Lean proof. See campaigns/phase-2/C11/04-survival-bounds.md.
+
+## C11 residual-first closure — 2026-12-06
+
+All R01–R05 complete; [final result and claim audit](campaigns/phase-2/C11/RESULT.md). Bounded acceptance met by exact identities, geometric tail error and precise closure/weight obstructions. No vanishing residual bound or Collatz proof; no machine check or numerical experiment. Original broader C11 scope, N001 and all other phase-2 campaigns remain parked. No active authorized work. Stop until explicit new authorization.

@@ -15,3 +15,6 @@ Owner activated C11 residual-first analytical scope only. Historical no-active-w
 2026-12-06 C11 continuation: R03 complete; next R04. Read 03-closure-obstructions.md; do not retry excluded universal contraction or exact fixed residue quotient. Analytical scope unchanged.
 
 2026-12-06 C11 continuation: R04 complete; next R05 final report and claims audit, then stop. No numerical experiment needed for bounded acceptance; other campaigns remain parked.
+
+## Latest override — 2026-12-06 C11 closed
+R01–R05 complete at approved residual-first scope. Read campaigns/phase-2/C11/RESULT.md. No active authorized tasks remain. Do not continue on bare continuation, activate another campaign, run diagnostics, or reopen broader C11 without explicit new authorization. Earlier active C11 instructions superseded.

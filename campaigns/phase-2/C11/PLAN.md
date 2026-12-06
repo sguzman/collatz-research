@@ -37,3 +37,6 @@ See [RESIDUAL-PROPOSAL.md](RESIDUAL-PROPOSAL.md) for N002, start-index generatin
 
 ## Current status — 2026-12-06
 Owner activated residual-first analytical scope only. [ACTIVATION.md](ACTIVATION.md) controls the current queue and resource constraints; original Dirichlet-series checkpoints above remain deferred. No optional numerical run authorized yet.
+
+## Final disposition — 2026-12-06
+Residual-first analytical scope complete and closed; [final result](RESULT.md). No further execution authorized. Original broader Dirichlet-series scope remains deferred.

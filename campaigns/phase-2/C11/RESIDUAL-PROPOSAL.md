@@ -20,3 +20,6 @@ Activation proposal: C11 residual-first scope, High for conceptual design and li
 
 ## Current disposition — 2026-12-06
 Owner selected this scope. Superseded for execution status by [ACTIVATION.md](ACTIVATION.md); analytical-only, proposed numerical ceilings not yet approved. R01 architecture complete.
+
+## Final disposition — 2026-12-06
+Residual-first analytical scope complete and closed; [final result](RESULT.md). No further execution authorized. Original broader Dirichlet-series scope remains deferred.
