@@ -9,3 +9,5 @@ This repository concerns Collatz only. Exclude unrelated mathematics, programmin
 
 ## Current override — 2026-12-06
 Owner activated C11 residual-first analytical scope only. Historical no-active-work statements above predate this activation. Read campaigns/phase-2/C11/ACTIVATION.md and 01-architecture.md; resume next ready R02 after owner switches to Medium and continues. All other campaigns remain parked; no optional numeric run without explicit budget approval. Stop at R05 or earlier acceptance. No old reruns or manuscript/publication.
+
+2026-12-06 C11 continuation: R02 complete; next R03 in activation queue. Read 02-recurrence-audit.md. All resource constraints unchanged.

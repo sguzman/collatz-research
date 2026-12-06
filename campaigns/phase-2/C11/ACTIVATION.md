@@ -9,9 +9,11 @@ Authorize residual-first analytical architecture and bounded deductive investiga
 | ID | Status | Deliverable |
 |---|---|---|
 | R01 | complete (architecture) | Freeze definitions, initial literature overlap and candidate recurrence; this file and 01-architecture.md |
-| R02 | ready after Medium handoff | Audit recurrence, hitting polynomials and exact small controls; compare known operators |
-| R03 | pending | Investigate closure and residue-class complexity; prove precise obstruction or useful special case |
+| R02 | complete | Audit recurrence, hitting polynomials and exact small controls; compare known operators |
+| R03 | ready | Investigate closure and residue-class complexity; prove precise obstruction or useful special case |
 | R04 | pending | Seek independently justified survival bounds, evaluate geometric and alternative weights; distinguish necessary/sufficient conditions |
 | R05 | pending | Claims audit and result memo; stop even if conjecture unresolved |
 
 Acceptance: exact identities and error bounds plus at least one independently audited useful estimate or precise obstruction to a proposed approach. No numerical diagnostic necessary if analytical acceptance achieved. A reformulation is not a proof. Literature novelty not presumed. Stop after R05 or earlier if acceptance reached and remaining tasks redundant; no campaign chaining. High architecture complete; owner may switch to Medium and continue R02.
+
+2026-12-06: Medium handoff received. R02 complete; see 02-recurrence-audit.md. R03 ready. No experiment performed; primary literature full-text access incomplete.
